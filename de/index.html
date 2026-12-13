@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joshua G. Mart&iacute;nez Zamora &middot; Ingenieurportfolio</title>
+<meta name="claude:search" content="Cover, profile and closing pages of an engineering portfolio for German internship applications: a cover with photo and name, a profile page with education, skills and languages, an index of six industry case studies, and a closing page with certifications and contact details.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5a636b,#9aa8ae);--rule:light-dark(#dfe3e6,#26343a);--teal:light-dark(#0b5d63,#4fb3b9);--tealbg:light-dark(#e6f0f0,#12262a);--red:light-dark(#c8372d,#ef6a5f);--panel:light-dark(#f5f7f8,#131d20)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact} svg text{font-family:Inter,system-ui,sans-serif} @media print{svg text{font-size:16px}} @page{size:A4;margin:12mm} @media print{html{zoom:.9} .case{break-before:page} .panel,figure,.idx li,.steps>div,svg{break-inside:avoid} .band,.route,.sheet{padding-top:18px!important;padding-bottom:18px!important} .fr .sheet{break-after:auto!important;border:0} .fr .idx-sheet,.fr .close-sheet{break-before:page} .cover .wrap{min-height:auto}}
+.fr{
+
+
+
+
+
+
+
+.sheet{padding:clamp(28px,4vw,56px) max(5vw,16px);border-bottom:1px solid var(--rule)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num,.name{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.mute{color:var(--mute)}
+
+.cover{background:var(--tealbg)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;min-height:min(78vh,760px)}
+.name{font-size:clamp(40px,6vw,76px);line-height:1.02;margin:14px 0 10px;font-weight:700}
+.role{font-size:clamp(18px,2vw,22px);margin:0 0 22px;max-width:40ch}
+.cover img{width:100%;max-width:380px;aspect-ratio:3/4;object-fit:cover;border-radius:6px;justify-self:end;background:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:8px}
+.facts div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule)}
+.facts .num{font-size:clamp(26px,3vw,36px);line-height:1;display:block}
+.facts small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 18px;margin:8px 0 0;font-size:14px}
+.spec dt,.spec dd{margin:0;padding:9px 0;border-bottom:1px solid var(--rule)}
+.spec dt{color:var(--mute);font-variant-numeric:tabular-nums}
+.spec dd b{font-weight:600}
+.lang{display:flex;gap:28px;margin-top:10px;flex-wrap:wrap}
+.lang div{border-left:4px solid var(--teal);padding-left:10px}
+.lang .num{font-size:26px;display:block;line-height:1.1}
+.lang small{font-size:13px;color:var(--mute)}
+
+.idx{list-style:none;margin:10px 0 0;padding:0;border-top:2px solid var(--ink)}
+.idx li{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,210px);gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule)}
+.idx .n{font-family:"Libre Caslon Text",Georgia,serif;font-size:30px;color:var(--teal);line-height:1}
+.idx .t{font-weight:600;font-size:17px;line-height:1.35}
+.idx .w{display:block;font-size:13px;color:var(--mute);margin-top:4px;font-weight:400}
+.idx .f .num{font-size:24px;display:block;line-height:1.1}
+.idx .f small{font-size:13px;color:var(--mute)}
+.idx a{color:inherit;text-decoration:none}
+.idx a:hover .t{color:var(--teal)}
+
+.contact{background:var(--panel);border-left:4px solid var(--teal);padding:18px 22px;margin-top:8px}
+.contact a{color:var(--teal)}
+footer{font-size:13px;color:var(--mute)}
+@media screen and (max-width:760px){.cover .wrap,.cols{grid-template-columns:minmax(0,1fr)}.cover img{justify-self:start;max-width:260px}.idx li{grid-template-columns:40px minmax(0,1fr)}.idx .f{grid-column:2}.facts{grid-template-columns:minmax(0,1fr)}}
+@media print{.sheet{break-after:page;border:0}.cover .wrap{min-height:auto}}
+
+}
+#c1{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:4%;right:4%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.hot .dot{border-color:#c8372d}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.df{display:block;font-size:13px;color:#c8372d;line-height:1.3;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.r{border-color:#c8372d}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:8px 12px;align-items:center;margin-top:14px;font-size:14px}
+.bars .b{height:18px;background:var(--rule);border-radius:2px;overflow:hidden}
+.bars .b span{display:block;height:100%;background:var(--teal)}
+.bars .b span.r{background:#c8372d}
+.bars .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end;height:220px;margin-top:18px;border-bottom:1px solid var(--ink)}
+.months div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.months span{display:block;background:#c8372d;border-radius:2px 2px 0 0}
+.months b{font-size:14px;font-variant-numeric:tabular-nums;margin-bottom:6px;white-space:nowrap}
+.mlab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;text-align:center;font-size:13px;color:var(--mute);margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.steps.prop{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps,.steps.prop{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.df{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;max-height:1000px;object-fit:contain;display:block;background:#fff;border:1px solid var(--rule);border-radius:4px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:70ch}
+@media print{.shots img{max-height:860px}}
+
+}
+#c2{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:4.5%;right:4.5%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.mine .dot{background:var(--teal)}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.df{display:block;font-size:13px;color:var(--mute);line-height:1.3;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.f{background:var(--teal)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 16px;margin-top:14px;font-size:14px}
+.spec dt,.spec dd{margin:0;padding:8px 0;border-bottom:1px solid var(--rule)}
+.spec dt{color:var(--mute)}
+.spec dd{font-variant-numeric:tabular-nums}
+.spec dd.r{color:#c8372d;font-weight:600}
+.force{margin-top:18px}
+.force svg{width:100%;height:auto;display:block}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.steps.prop{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps,.steps.prop{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.df{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+#c3{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:5%;right:5%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.hot .dot{border-color:#c8372d}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.df{display:block;font-size:13px;color:#c8372d;line-height:1.3;margin-top:4px}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.r{border-color:#c8372d}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.checks{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.checks th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 8px 6px 0;border-bottom:1px solid var(--ink)}
+.checks td{padding:8px 8px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.checks td.v{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--teal);font-weight:600}
+.bad{color:#c8372d;font-weight:600}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:8px 12px;align-items:center;margin-top:14px;font-size:14px}
+.bars .b{height:18px;background:var(--rule);border-radius:2px;overflow:hidden}
+.bars .b span{display:block;height:100%;background:var(--teal)}
+.bars .b span.r{background:#c8372d}
+.bars .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.steps.prop{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps,.steps.prop{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 3;margin:0;width:34px;height:34px;z-index:1}.df,.sub{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+#c4{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:7%;right:7%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.chart svg{width:100%;height:auto;display:block;margin-top:14px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.sub{margin-top:0}}
+
+}
+#c5{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:7%;right:7%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.wk{display:block;font-size:12px;color:var(--teal);font-weight:600;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:end;height:230px;margin-top:18px;border-bottom:1px solid var(--ink)}
+.ba div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.ba span{display:block;border-radius:2px 2px 0 0}
+.ba b{font-family:"Libre Caslon Text",Georgia,serif;font-size:28px;margin-bottom:6px;white-space:nowrap}
+.blab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;text-align:center;font-size:13px;color:var(--mute);margin-top:6px}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 14px;align-items:start;margin-top:14px;font-size:14px}
+.bars b{font-weight:600}
+.bars span{color:var(--mute);font-size:13px;line-height:1.4}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.ctrl{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.ctrl th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 10px 6px 0;border-bottom:1px solid var(--ink)}
+.ctrl td{padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.ctrl td:first-child{color:var(--teal);font-weight:600;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 3;margin:0;width:34px;height:34px;z-index:1}.sub,.wk{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+#c6{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:7%;right:7%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.mine .dot{background:var(--teal)}
+.line li.hot .dot{border-color:#c8372d}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.f{background:var(--teal)}
+.key i.r{border-color:#c8372d}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.tl svg{width:100%;height:auto;display:block;margin-top:14px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.team{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.team th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 10px 6px 0;border-bottom:1px solid var(--ink)}
+.team td{padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.team tr.me td{font-weight:600}
+.team tr.me td:first-child{color:var(--teal)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.sub{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+.line .st,.line .df,.line .sub{font-size:12px;hyphens:manual}
+</style>
+<meta name="description" content="Engineering portfolio of Joshua G. Martínez Zamora, mechanical engineering student (Tecnológico de Monterrey and TH Brandenburg).">
+<style>.topnav{position:sticky;top:0;z-index:10;display:flex;justify-content:flex-end;gap:16px;align-items:center;padding:8px max(5vw,16px);background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid #dfe3e6;font:600 14px/1.4 Inter,system-ui,sans-serif}.topnav a{color:#0b5d63;text-decoration:none}.topnav a.on{color:#14161a;text-decoration:underline}.topnav .sp{flex:1;color:#5a636b;font-weight:500}.case{scroll-margin-top:44px}@media print{.topnav{display:none}}</style>
+</head>
+<body>
+<nav class="topnav"><span class="sp">Joshua G. Martínez Zamora</span><a href=".././" hreflang="en">EN</a><a class="on" href="./" hreflang="de">DE</a><a href="../Joshua_Martinez_Portfolio_DE.pdf" download>PDF herunterladen</a></nav>
+<div class="fr">
+
+<section class="sheet cover">
+ <div class="wrap">
+  <div>
+   <span class="tag">Ingenieurportfolio · 2026</span>
+   <div class="name">Joshua G. Martínez Zamora</div>
+   <p class="role">Maschinenbaustudent mit Schwerpunkt Produktentwicklung, Fertigungsprozesse und Qualität. Doppelabschluss, Tecnológico de Monterrey und TH Brandenburg.</p>
+   <p class="mute">Sechs Industrieprojekte, von der Ausschussanalyse an einer Automobil-Lackierlinie bis zur Schadensanalyse eines Schmiedewerkzeugs aus der Luftfahrt. Ich suche ein Praktikum und/oder eine Abschlussarbeit in Deutschland.</p>
+   <div class="facts" id="facts"></div>
+  </div>
+  <img src="../img/joshua.jpg" alt="Porträt von Joshua G. Martínez Zamora">
+ </div>
+</section>
+
+<section class="sheet">
+ <div class="wrap">
+  <h2>Profil</h2>
+  <p>Ich studiere Maschinenbau am Tecnológico de Monterrey (Abschluss 2027) und verbringe das Doppelabschlussjahr an der TH Brandenburg. Meine bisherige Arbeit liegt dort, wo Konstruktion auf die Fertigung trifft: Maschinenelemente nachrechnen, Bauteilschäden analysieren und mit Lean Six Sigma herausfinden, wo ein Prozess Qualität und Zeit verliert. Außerdem habe ich fast zwei Jahre lang das Budget eines studentischen Teams für autonome Fahrzeuge verantwortet.</p>
+  <div class="cols" style="margin-top:22px">
+   <div class="panel">
+    <h3>Ausbildung</h3>
+    <dl class="spec">
+     <dt>09/2026 – 08/2027</dt><dd><b>TH Brandenburg</b>, Maschinenbau, DHIK-Doppelabschlussprogramm</dd>
+     <dt>2021 – 2027</dt><dd><b>Tecnológico de Monterrey</b>, B.Sc. Maschinenbau</dd>
+     <dt>08/2020 – 05/2023</dt><dd><b>International Baccalaureate Diploma</b>, Oberstufe des Tecnológico de Monterrey: Business and Management (HL), Mathematik und Physik (SL), Extended Essay in Physik über Kernspaltung und Kernfusion</dd>
+     <dt>06/2022 – 07/2022</dt><dd><b>Introduction to Engineering Programme</b> in Deutschland, mit Werksbesichtigungen bei Porsche, BMW, Mercedes-Benz und Volkswagen</dd>
+    </dl>
+    <h3 style="margin-top:22px">Sprachen</h3>
+    <div class="lang"><div><span class="num" style="font-size:20px">Muttersprache</span><small>Spanisch</small></div><div><span class="num">C1</span><small>Englisch</small></div><div><span class="num">B1</span><small>Deutsch</small></div></div>
+   </div>
+   <div class="panel">
+    <h3>Kenntnisse</h3>
+    <dl class="spec" id="skills"></dl>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet idx-sheet">
+ <div class="wrap">
+  <h2>Sechs Projekte</h2>
+  <p class="mute">Jedes Projekt ist wie ein A3-Bericht aufgebaut: das Problem, die Daten, was ich getan habe, was wir herausgefunden haben und was ich gelernt habe. Unternehmensdaten sind gerundet oder zusammengefasst.</p>
+  <ol class="idx" id="idx"></ol>
+ </div>
+</section>
+
+</div>
+<div class="case" id="c1">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Projekt · IAC, Tier-1-Zulieferer für Fahrzeuginnenausstattung · 2026</span>
+   <h1>Die Lackierung verursachte fast die Hälfte des Werksausschusses, und zwei Programme drei Viertel davon</h1>
+   <p class="lede">Echte Werkserfahrung mit einem echten Qualitätsproblem: Ich habe den Lackierprozess eines Tier-1-Zulieferers für Innenausstattung aufgenommen und seine Ausschussdaten analysiert, um zu zeigen, wo Geld verloren geht und welche Ursachen zuerst anzugehen sind.</p>
+  </div>
+  <div class="figs" id="c1-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Der Lackierprozess, den ich aufgenommen habe, mit den Fehlerfamilien, die an jedem Schritt entstehen</h3>
+  <ol class="line" id="c1-line"></ol>
+  <div class="key"><span><i></i>Prozessschritt</span><span><i class="r"></i>Schritt, an dem eine wichtige Fehlerfamilie entsteht</span><span>Vereinfacht aus meiner SIPOC- / Swimlane-Darstellung der Lackiererei</span></div>
+ </div>
+</section>
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Vier Fehlerfamilien erklären 61 % des lackbedingten Ausschusses</h2>
+   <p>Kosten der lackbedingten Fehlercodes, April 2026, USD.</p>
+   <div class="bars" id="c1-pareto"></div>
+   <p class="note">Verunreinigung fasst zwei Verunreinigungscodes zusammen. Daten aus dem monatlichen Ausschussbericht des Werks.</p>
+  </div>
+  <div class="panel">
+   <h2>Zwei Programme tragen 75 % des Lackausschusses</h2>
+   <p>Lackausschuss nach Fahrzeugprogramm, Januar bis April 2026, USD.</p>
+   <div class="bars" id="c1-programs"></div>
+   <p class="note">Programme anonymisiert. Ein Türverkleidungs- und ein Instrumententafel-Programm liegen vorn.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Ein stabiles Grundniveau von etwa 20 Tsd. USD pro Monat</h2>
+   <p>Monatlicher Lackausschuss, 2026, USD.</p>
+   <div class="months" id="c1-months"></div>
+   <div class="mlab" id="c1-mlab"></div>
+  </div>
+  <div class="panel">
+   <h2>Was ich getan habe</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Define.</b> Den gesamten Lackierprozess als SIPOC mit Swimlanes dargestellt: Lieferanten, Inputs, die elf Prozessschritte, Outputs und Kunden vom Tier 1 bis zum OEM.</div>
+    <div><b>Measure.</b> Mit dem Ausschussreporting des Werks (Zehntausende Ausschussdatensätze pro Jahr) gearbeitet, um den Lackausschuss pro Monat, Programm und Fehlercode zu beziffern.</div>
+    <div><b>Analyse.</b> Pareto-Auswertungen erstellt, um die wenigen wichtigen von den vielen kleinen Ursachen zu trennen, und jede Fehlerfamilie dem Prozessschritt zugeordnet, an dem sie entsteht. Der Reinigungsbereich zeigte sich als Hauptquelle von Fehlern und Verschwendung.</div>
+    <div><b>Improve (vorgeschlagen).</b> Maßnahmen für den Reinigungsbereich empfohlen, beginnend mit einer standardisierten Reinigung (siehe unten).</div>
+   </div>
+   <ul class="tools"><li>DMAIC</li><li>SIPOC</li><li>Swimlane-Darstellung</li><li>Pareto-Analyse</li><li>Excel-Pivot-Tabellen</li><li>Lean Six Sigma Green Belt</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Mein Vorschlag: zuerst den Reinigungsbereich verbessern, beginnend mit einem Standard</h2>
+   <p>Die Analyse zeigte, dass die meisten Fehler und die meiste Verschwendung bei der Reinigung beginnen. Ich habe vier Maßnahmen in dieser Priorität vorgeschlagen.</p>
+   <div class="steps prop">
+    <div><b>1 · Reinigung standardisieren.</b> Genau festlegen, wie jedes Teil zu reinigen ist, unterstützt durch digitale Arbeitsanweisungen an der Station. Geringste Kosten, schnellste Wirkung und die Basis für alles Weitere.</div>
+    <div><b>2 · Abgetrennte Reinigungskabine.</b> Den Reinigungsbereich einhausen, damit Staub und Partikel aus dem übrigen Werk die Teile vor dem Lackieren nicht erreichen.</div>
+    <div><b>3 · Neue Kabinenlüftung.</b> Die Lüftung der Lackierkabinen umbauen, um Luftstrom und Temperatur zu regeln und so Verunreinigungen und Oberflächenfehler zu verringern.</div>
+    <div><b>4 · Automatische Sichtprüfung (optional).</b> Bildverarbeitung am Quality Gate einsetzen, um Fehler zuverlässig zu erkennen und Daten an den Prozess zurückzumelden.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Was ich gelernt habe</h2>
+  <div class="steps">
+   <div><b>Ausschuss ist konzentriert.</b> Zwei Programme und vier Fehlerfamilien machen den Großteil der Kosten aus, deshalb wirkt Fokus besser als eine werksweite Kampagne.</div>
+   <div><b>Nicht jeder Lackausschuss ist ein Lackproblem.</b> Dellen, Kratzer und heruntergefallene Teile entstehen beim Handling, nicht in der Lackierkabine.</div>
+   <div><b>Erst die Prozesslandkarte, dann die Daten.</b> Ohne Prozesslandkarte sind Fehlercodes nur Etiketten; mit ihr zeigt jeder auf einen Schritt und einen Verantwortlichen.</div>
+  </div>
+  <div class="scope">
+   <p><b>Umfang.</b> Meine Mitarbeit an diesem Projekt endete mit meinem Wechsel nach Deutschland für das Doppelabschlusssemester. Diese Seite zeigt daher meine Analyse, meine Vorschläge und was ich gelernt habe, kein Endergebnis. Zahlen sind zusammengefasst und anonymisiert; vertrauliche Teiledaten werden nicht gezeigt.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Die vollständige SIPOC-Darstellung, die ich erstellt habe</h2>
+   <p>Lieferanten, Inputs, Prozess, Outputs und Kunden der Lackiererei, vom Einlegen der Teile bis zum OEM. Erstellt in Lucidchart; Beschriftungen auf Spanisch.</p>
+   <div class="shots">
+    <figure><img src="../img/iac-sipoc.png" alt="SIPOC-Darstellung des Lackierprozesses: Werksbereiche als Lieferanten und Kunden, Inputs wie Lack, Alkohol und Gestelle, und die Prozessschritte vom Einlegen, Reinigen, Beflammen, Lackieren und Ofen bis zu Prüfung, Verpackung und Lieferung an Tier 1 und OEM."><figcaption>Pfeile mit Buchstaben (P, R, A, B, C) verbinden jeden Bereich, der einen Output erhält, mit der Stelle, an der er den Prozess wieder beliefert.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Portfolio, Projekt 1 von 6</div></footer>
+
+<script>
+{
+const usd=n=>Math.round(n).toLocaleString('de-DE')+' $';
+const k=n=>(n/1000).toFixed(1).replace('.',',')+'k $';
+const months=[['Jan',19540],['Feb',24626],['Mär',19207],['Apr',16366]];
+const plant=[[44365,3034488],[46403,3067204],[45678,3743708],[37435,3405099]];
+const paintTot=months.reduce((a,m)=>a+m[1],0);
+const plantTot=plant.reduce((a,p)=>a+p[0],0);
+const programs=[['Programm A · Türverkleidungen',35290],['Programm B · Instrumententafel',24620],['Programm C · Mittelkonsole',8535],['Programm D · Mittelkonsole',6435],['Andere Programme',4859]];
+const top2=(programs[0][1]+programs[1][1])/paintTot;
+const pareto=[['Verunreinigung',4321],['Dellen',2490],['Lacküberschuss',2182],['Spritzer',1728],['Lackklumpen',1465],['Kratzer',1229],['In der Kabine gefallene Teile',1062],['Wasserflecken',760],['Fehlender Lack',713],['Andere Lackfehler',1625]];
+const parTot=pareto.reduce((a,p)=>a+p[1],0);
+const top4=pareto.slice(0,4).reduce((a,p)=>a+p[1],0)/parTot;
+const rate=p=>(p[0]/p[1]*100).toFixed(2).replace('.',',')+'\u202F%';
+const figs=[[k(paintTot/4),'durchschnittlicher Lackausschuss pro Monat, Jan bis Apr 2026'],[Math.round(paintTot/plantTot*100)+' %','des gesamten Werksausschusses stammte von lackierten Teilen'],[Math.round(top2*100)+' %','des Lackausschusses in nur zwei Fahrzeugprogrammen'],[rate(plant[0]).replace('\u202F%','')+' → '+rate(plant[3]),'Werksausschuss als Anteil am Umsatz, Jan bis Apr']];
+document.getElementById('c1-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Einlegen','Dellen'],['Rei­nigung 1','Verun­reinigung'],['Be­flammen',''],['Rei­nigung 2','Verun­reinigung, Wasser­flecken'],['Ablüften',''],['Lackie­ren A','Über­schuss, Klumpen, Spritzer'],['Lackie­ren B','Feh­lender Lack'],['Ofen',''],['Ent­nehmen','Kratzer, Stürze'],['Sicht­prüfung',''],['Etikett, Beutel, Verpa­ckung','']];
+document.getElementById('c1-line').innerHTML=steps.map(s=>`<li class="${s[1]?'hot':''}"><span class="dot"></span><span class="st">${s[0]}</span>${s[1]?`<span class="df">${s[1]}</span>`:''}</li>`).join('');
+const bars=(id,rows,tot,hot)=>{const max=Math.max(...rows.map(r=>r[1]));document.getElementById(id).innerHTML=rows.map((r,i)=>`<span>${r[0]}</span><span class="b"><span class="${i<hot?'r':''}" style="width:${r[1]/max*100}%"></span></span><span class="v">${usd(r[1])} · ${Math.round(r[1]/tot*100)} %</span>`).join('')};
+bars('c1-pareto',pareto,parTot,4);
+bars('c1-programs',programs,paintTot,2);
+const mx=Math.max(...months.map(m=>m[1]));
+document.getElementById('c1-months').innerHTML=months.map(m=>`<div><b>${k(m[1])}</b><span style="height:${m[1]/mx*80}%"></span></div>`).join('');
+document.getElementById('c1-mlab').innerHTML=months.map(m=>`<span>${m[0]}</span>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c2">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Projekt · FRISA Aerospace, Industrie-Challenge am Tec de Monterrey · 2026</span>
+   <h1>Warum reißt ein Dorn aus 4340-Stahl plötzlich nach etwa 30 Schmiedesequenzen?</h1>
+   <p class="lede">Eine Schadensanalyse im Fünferteam für ein echtes Schmiedewerk. FRISA walzt Turbinenringe aus Inconel für Flugzeugtriebwerke auf einem Stahldorn, und die Dorne rissen ohne Vorwarnung. Wir erhielten ein gebrochenes Dornstück, sammelten die Prozessbedingungen im Werk und führten die Analyse von der Inspektion und veröffentlichten Fallstudien bis zur Grundursache und einem Instandhaltungsvorschlag.</p>
+  </div>
+  <div class="figs" id="c2-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Unser Vorgehen in der Schadensanalyse; ausgefüllt sind die Schritte, an denen ich gearbeitet habe</h3>
+  <ol class="line" id="c2-line"></ol>
+  <div class="key"><span><i class="f"></i>Schritt, an dem ich gearbeitet habe</span><span><i></i>Schritt unter Leitung von Teamkollegen</span><span>Aus unserem Team-Gantt</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Was der Dorn Teil für Teil aushalten muss</h2>
+   <p>Betriebsbedingungen, die wir im Werk angefragt und in einem Gespräch mit den dortigen Ingenieuren bestätigt haben. Werte gerundet und ungefähr.</p>
+   <dl class="spec" id="c2-spec"></dl>
+   <p class="note">Ein heißer Ring bei etwa 1.000 °C, sehr hohe Radiallast und Wassersprühkühlung zwischen den Teilen: ein mechanischer und thermischer Zyklus, der sich etwa einmal pro Minute wiederholt.</p>
+  </div>
+  <div class="panel">
+   <h2>Die Last erreicht etwa 640 Tonnen-Kraft</h2>
+   <p>Radiale Walzkraft über einen repräsentativen Ring, wie vom Werk aufgezeichnet. Verlauf aus dem Diagramm des Werks nachgezeichnet; Werte ungefähr.</p>
+   <div class="force" id="c2-force"></div>
+   <p class="note">Die Last steigt in den ersten Sekunden an, bleibt fast während des ganzen Walzens hoch und fällt am Ende ab, einmal pro Ring.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Die Probe an der richtigen Stelle schneiden</h2>
+   <p>Ein Bruchstück kann man nur einmal schneiden, deshalb haben wir die Schnitte geplant, bevor wir die Säge angesetzt haben. Unser erster Plan sah kleine Proben nahe der Dornmitte vor; wir haben ihn verworfen und stattdessen Proben von 15 × 7 mm entlang der Risspfade nahe dem markierten Bruchausgang entnommen, damit Metallographie, Härte, EDX und REM dasselbe Material dort untersuchen, wo das Versagen begann.</p>
+   <ul class="tools"><li>Bruchausgang markiert</li><li>Querschliffe durch Sekundärrisse</li><li>Härteverlauf</li><li>Lichtmikroskopie</li><li>REM-Fraktographie</li><li>EDX-Analyse</li></ul>
+  </div>
+  <div class="panel">
+   <h2>Was ich getan habe</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Fakten sammeln.</b> Am Fragenkatalog für das Werk mitgearbeitet (Zeichnungen, Last und Temperatur, Werkstoffzeugnis, Wärmebehandlung, Standzeit in Sequenzen) und die Antworten als Basis der Analyse aufbereitet.</div>
+    <div><b>Untersuchen.</b> Sichtprüfung und Fotodokumentation des Bruchstücks durchgeführt, danach Härteprüfung und Lichtmikroskopie mit Teamkollegen.</div>
+    <div><b>Recherchieren.</b> Veröffentlichte Schadensanalysen von Ringwalzdornen aus 4340 gesucht und mit unserem Fall verglichen. So wurde sichtbar, was FRISA mit anderen Schmieden gemeinsam hat und was für seine Dorne spezifisch ist.</div>
+    <div><b>Planen.</b> An der Projektplanung in einem zweiwöchigen Gantt mit Verantwortlichen für jeden Schritt mitgewirkt, nach dem üblichen Ablauf einer Schadensanalyse.</div>
+    <div><b>Vorbeugen.</b> Das Instandhaltungsmodell auf Basis von TPM mitentwickelt, damit das Werk handeln kann, bevor der nächste Dorn reißt, statt danach.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Was die Befunde zeigten</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Bruchfläche.</b> Ermüdung unter Umlaufbiegung. Die Risse begannen an der Außenfläche am Übergang vom Dornkopf zum Schaft, mit Stufen (Ratchet Marks) aus mehreren Ausgängen, einer glatten Schwingbruchzone und einem plötzlichen Restbruch mit Scherlippe. Beim zweiten Dorn verlief der Riss unter etwa 45°, ein Zeichen für Biegung in Kombination mit Torsion.</div>
+    <div><b>Metallographie.</b> Wie erwartet angelassener Martensit, aber mit Randrissen, mehr Martensit nahe der Oberfläche als zur Mitte hin und eingelagerten Karbiden, die auf eine unvollständige Austenitisierung in der ursprünglichen Wärmebehandlung hindeuten.</div>
+    <div><b>REM.</b> Eine flache Ausgangszone ohne sichtbare plastische Verformung, Wabenbruch (Dimples) auf dem größten Teil der Fläche sowie nichtmetallische Einschlüsse und Porosität im Stahl.</div>
+    <div><b>FEM (Teamkollegen).</b> Ein linear-statisches Modell der Dornbaugruppe bestätigte, dass der Dorn als Biegebalken zwischen seinen Auflagern arbeitet und dass verschlissene Hülsen und Adapter diese Auflager verändern. Es diente dazu, den Spannungsverlauf zu verstehen, nicht um einen Zahlenwert vorherzusagen.</div>
+   </div>
+  </div>
+  <div class="panel">
+   <h2>Die Härte fällt zur Mitte hin um etwa 7 HRC</h2>
+   <p>Zehn Eindrücke im Abstand von etwa 0,5 cm, vom Rand des Querschnitts zur Mitte. Werte ungefähr.</p>
+   <div class="force" id="c2-hrc"></div>
+   <p class="note">Der Verlauf passt zur Metallographie: Das Abschrecken hat die Oberfläche stärker gehärtet als den Kern, daher ist der Kern der schwächste Teil des Querschnitts, und genau dort liegt der Restbruch.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Aus unserer Laborarbeit</h2>
+   <p>Fotos und Schliffbilder aus unserem Abschlussbericht. Die Beschriftungen auf den Bruchflächenfotos sind wie eingereicht auf Spanisch.</p>
+   <div class="shots">
+  <figure><img src="../img/frisa-mandrel1.jpg" alt="Bruchfläche von Dorn 1, nach Phasen beschriftet: Ausgang am Rand, Ratchet Marks, Schwingbruchzone und Restbruch."><figcaption>Bruchfläche von Dorn 1, nach Phasen beschriftet: Ausgang am Rand, Ratchet Marks, Schwingbruchzone und Restbruch.</figcaption></figure>
+  <figure><img src="../img/frisa-mandrel2.jpg" alt="Dorn 2: ein diagonaler Riss unter etwa 45°, das Zeichen für Biegung mit Torsion."><figcaption>Dorn 2: ein diagonaler Riss unter etwa 45°, das Zeichen für Biegung mit Torsion.</figcaption></figure>
+  <figure><img src="../img/frisa-hardness.jpg" alt="Der Querschnitt für den Härteverlauf, mit markierter Eindrucklinie vom Rand zur Mitte."><figcaption>Der Querschnitt für den Härteverlauf, mit markierter Eindrucklinie vom Rand zur Mitte.</figcaption></figure>
+  <figure><img src="../img/frisa-crack.jpg" alt="Lichtmikroskopische Aufnahme eines Risses, der vom Rand durch den angelassenen Martensit wächst."><figcaption>Lichtmikroskopische Aufnahme eines Risses, der vom Rand durch den angelassenen Martensit wächst.</figcaption></figure>
+  <figure><img src="../img/frisa-sem.jpg" alt="REM am Bruchausgang, 100×: Waben, Einschlüsse und Porosität im Stahl."><figcaption>REM am Bruchausgang, 100×: Waben, Einschlüsse und Porosität im Stahl.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Grundursache: drei Faktoren, die sich addieren</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b><span style="color:#c8372d">1</span> Werkstoffqualität.</b> Karbide, Porosität und Einschlüsse sowie ein Gefälle von Rand zu Kern wirken ab der ersten Sequenz als innere Spannungskonzentrationen.</div>
+    <div><b><span style="color:#c8372d">2</span> Geometrie.</b> Der Übergang vom Kopf zum Schaft konzentriert die Biegespannung, und genau dort begann jeder Riss.</div>
+    <div><b><span style="color:#c8372d">3</span> Zyklische Last.</b> Umlaufbiegung unter bis zu etwa 640 tf lässt den Riss mit jeder Umdrehung wachsen, während der heiße Ring und die Sprühkühlung zusätzlich einen thermischen Zyklus aufbringen.</div>
+   </div>
+   <p class="note">Ohne regelmäßige Rissprüfung wächst der Riss unbemerkt, bis der Restquerschnitt die Last nicht mehr tragen kann. Deshalb erlebt das Werk ein plötzliches Versagen.</p>
+  </div>
+  <div class="panel">
+   <h2>Vergleich mit veröffentlichten Fällen</h2>
+   <p>Zwei universitäre Schadensanalysen von Ringwalzdornen aus 4340, durchgeführt mit US-Schmieden, die ich als Referenz genutzt habe.</p>
+   <dl class="spec" id="c2-lit"></dl>
+   <p class="note">Quellen: Costalupes (2012) mit Schlosser Forge; Venz und Vasilyev (2023) mit Carlton Forge Works, beides Senior Projects der Cal Poly.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Von der Analyse zur Vorbeugung: ein TPM-Modell für die Dorne</h2>
+   <p>Eine Schadensanalyse lohnt sich nur, wenn sie verändert, wie das Werkzeug betrieben wird. Unser Instandhaltungsvorschlag nutzte die TPM-Säulen, auf denen der Kurs aufbaut.</p>
+   <div class="steps prop">
+    <div><b>Geplante Instandhaltung.</b> Jeden Dorn nach etwa 25 Sequenzen ausmustern, vor den ~30, bei denen er versagt, und ihn vor dieser Grenze mit Farbeindringprüfung oder Ultraschall prüfen, damit frühe Risse erkannt werden.</div>
+    <div><b>Autonome Instandhaltung.</b> Einfache Prüfungen durch die Werker zwischen den Sequenzen auf Oberflächenrisse und Hülsenverschleiß sowie Drehen des Dorns um 180° nach einer festgelegten Anzahl von Sequenzen, um die Schädigung zu verteilen.</div>
+    <div><b>Qualitätsinstandhaltung.</b> Austenitisierungs- und Abschreckbadtemperatur überwachen, saubereren 4340 mit Eingangsprüfung jeder Charge einkaufen und, wie in den Referenzstudien vorgeschlagen, Bainitisieren für ein zäheres bainitisches Gefüge prüfen.</div>
+    <div><b>Gezielte Verbesserung und Nachverfolgung.</b> Den Dorn vorwärmen und die Sprühkühlung anpassen, um Temperaturgradienten zu verringern, und für jeden Dorn Sequenzen, Prüfungen und Ausfälle erfassen, um die OEE zu verfolgen.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Was ich gelernt habe</h2>
+  <div class="steps" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+   <div><b>Erst fragen, dann schneiden.</b> Die Fragen an das Werk (Last, Temperatur, Zyklus, Wärmebehandlung) haben jeden späteren Versuch geprägt.</div>
+   <div><b>Die Bruchfläche erzählt die Geschichte.</b> Ausgang, Rastlinien, Chevrons sowie duktile oder spröde Zonen zu lesen, ist der erste und günstigste Befund überhaupt.</div>
+   <div><b>Erst vergleichen, dann schließen.</b> Veröffentlichte Fälle bestätigten den Mechanismus und zeigten zugleich, was bei unseren Dornen einzigartig war: die Werkstofffehler.</div>
+   <div><b>Die Analyse ist nur die halbe Arbeit.</b> Eine Grundursache wird erst nützlich, wenn daraus ein Instandhaltungsplan wird, den das Werk umsetzen kann.</div>
+  </div>
+  <div class="scope">
+   <p><b>Umfang.</b> Eine einsemestrige Team-Challenge mit fünf Studierenden, gestellt von FRISA Aerospace und betreut vom Dozenten des Kurses. Die Prozessdaten stammen aus dem Werk, sind gerundet und nur so weit dargestellt, wie es zur Erklärung des Falls nötig ist; Zeichnungen oder vertrauliche Daten werden nicht gezeigt. Die FEM-Berechnung haben Teamkollegen durchgeführt.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Portfolio, Projekt 2 von 6</div></footer>
+
+<script>
+{
+const figs=[['~640 tf','maximale Radialkraft auf den Dorn beim Walzen eines Rings'],['~30','Schmiedesequenzen, bevor ein Dorn versagt'],['~1.000 °C','Ringtemperatur beim Walzen, gegen Ende leicht abkühlend'],['~1 min','Kontakt pro Teil, Sprühkühlung zwischen den Teilen']];
+document.getElementById('c2-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Werks­daten','Fragen, Zeich­nungen, Zeug­nisse',1],['Lite­ratur','ähnliche veröffent­lichte Fälle',1],['Sicht­prüfung','Fotos, Bruch­ausgang',1],['Maße','',0],['Proben­plan','wo schneiden',0],['Härte','vs. 350–400 HB',1],['Metallo­graphie','Gefüge',1],['REM / EDX','Bruch, Chemie',0],['Fehler­baum / RCA','',0],['CAE','Lastmodell',0],['TPM-Modell','Vorbeugung',1]];
+document.getElementById('c2-line').innerHTML=steps.map(s=>`<li class="${s[2]?'mine':''}"><span class="dot"></span><span class="st">${s[0]}</span>${s[1]?`<span class="df">${s[1]}</span>`:''}</li>`).join('');
+const spec=[['Dorn','Ø ~195 mm, ~1,4 m lang',0],['Werkstoff','Stahl AISI 4340',0],['Wärmebehandlung','Vergütet, 350–400 HB',0],['Oberfläche','Ra 3,2 µm',0],['Gewalzter Ring','Inconel 718 Plus, ~0,5 m hoch',0],['Ringwachstum','Innen-Ø ~210 → ~240 mm',0],['Ringtemperatur','~1.050 → ~980 °C',1],['Maximale Radialkraft','~640 tf',1],['Kühlung','Sprühwasser zwischen den Teilen',1],['Gemeldete Ausfallart','Plötzlicher Riss',1]];
+document.getElementById('c2-spec').innerHTML=spec.map(s=>`<dt>${s[0]}</dt><dd class="${s[2]?'r':''}">${s[1]}</dd>`).join('');
+const f=[26,42,37,72,69,59,79,65,69,76,63,74,71,64,69,56,18];
+const W=560,H=220,pl=40,pb=26,pt=10,pr=10,max=90;
+const x=i=>pl+i*(W-pl-pr)/(f.length-1), y=v=>pt+(H-pt-pb)*(1-v/max);
+const pts=f.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+const grid=[0,20,40,60,80].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/>`).join('');
+const pk=6;
+document.getElementById('c2-force').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Radialkraft über einen Ring, Maximum bei etwa 640 Tonnen-Kraft">${grid}<polyline points="${pts}" fill="none" stroke="#c8372d" stroke-width="3" stroke-linejoin="round"/><circle cx="${x(pk)}" cy="${y(f[pk])}" r="5" fill="#c8372d"/><text x="${x(pk)+10}" y="${y(f[pk])-6}" font-size="13" font-weight="600" fill="var(--ink)">≈ 640 tf</text><text x="${(W+pl)/2}" y="${H-4}" text-anchor="middle" font-size="12" fill="var(--mute)">Zeit über einen Ring →</text></svg>`;
+const h=[43.4,42.9,41.6,40.5,40.0,38.5,38.4,37.9,37.8,36.3];
+const HW=560,HH=220,hl=40,hb=26,ht=14,hr=14,lo=34,hi=45;
+const hx=i=>hl+i*(HW-hl-hr)/(h.length-1), hy=v=>ht+(HH-ht-hb)*(1-(v-lo)/(hi-lo));
+const hg=[36,40,44].map(v=>`<line x1="${hl}" x2="${HW-hr}" y1="${hy(v)}" y2="${hy(v)}" stroke="var(--rule)"/><text x="${hl-6}" y="${hy(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`).join('');
+const hp=h.map((v,i)=>`<circle cx="${hx(i).toFixed(1)}" cy="${hy(v).toFixed(1)}" r="5" fill="var(--teal)"/>`).join('');
+document.getElementById('c2-hrc').innerHTML=`<svg viewBox="0 0 ${HW} ${HH}" role="img" aria-label="Härte fällt von etwa 43 HRC am Rand auf etwa 36 HRC nahe der Mitte">${hg}<polyline points="${h.map((v,i)=>hx(i).toFixed(1)+','+hy(v).toFixed(1)).join(' ')}" fill="none" stroke="var(--teal)" stroke-width="3"/>${hp}<text x="${hx(0)+8}" y="${hy(h[0])-8}" font-size="13" font-weight="600" fill="var(--ink)">≈ 43 HRC am Rand</text><text x="${hx(9)-4}" y="${hy(h[9])+22}" text-anchor="end" font-size="13" font-weight="600" fill="var(--ink)">≈ 36 HRC nahe der Mitte</text><text x="${(HW+hl)/2}" y="${HH-4}" text-anchor="middle" font-size="12" fill="var(--mute)">Rand → Mitte, etwa 4,5 cm →</text></svg>`;
+const lit=[['Gleicher Werkstoff','4340, vergütet, in allen drei Fällen',0],['Zielhärte','38–42 / 35–40 / ~36–42 HRC',0],['Standzeit','~30 Sequenzen bei Carlton und bei FRISA',0],['Mechanismus','Ermüdung von der Außenfläche in allen drei',0],['Härtegefälle','6–8 HRC von Rand zu Kern in allen drei',0],['Nur bei FRISA','Rissverlauf ~45°: Biegung plus Torsion',1],['Nur bei FRISA','Karbide, Porosität und Einschlüsse im Stahl',1]];
+document.getElementById('c2-lit').innerHTML=lit.map(s=>`<dt>${s[0]}</dt><dd class="${s[2]?'r':''}">${s[1]}</dd>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c3">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Projekt · DAIKIN Industrie-Challenge, Maschinenelemente am Tec de Monterrey · 2026</span>
+   <h1>Die Schwachstellen eines 1,7 m langen HVAC-Gebläseantriebs finden, bevor er im Einsatz versagt</h1>
+   <p class="lede">Ein Design-Review eines realen gewerblichen HVAC-Antriebsstrangs: Ein 3/4-HP-Motor treibt über eine elastische Klauenkupplung vier Gebläse auf einer langen Hohlwelle an. In einem studentischen Team habe ich die Handrechnungen aller Elemente nach statischen, Ermüdungs- und Schwingungskriterien, die Konstruktionsänderungen und den Vorschlag an DAIKIN erarbeitet; das Team hat außerdem die gesamte Baugruppe als Finite-Elemente-Modell aufgebaut.</p>
+  </div>
+  <div class="figs" id="c3-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Der analysierte Antriebsstrang, vom Motor bis zum letzten Gebläse, mit den kritischen Elementen</h3>
+  <ol class="line" id="c3-line"></ol>
+  <div class="key"><span><i></i>Element geprüft, innerhalb der Grenzen</span><span><i class="r"></i>Element als kritisch eingestuft</span><span>Vereinfacht aus der Zusammenbauzeichnung und meinem Freikörperbild</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Nachweise, Element für Element</h2>
+   <p>Handrechnungen für den ungünstigsten Fall: maximales Drehmoment bei der niedrigsten Drehzahl, 500 min⁻¹.</p>
+   <table class="checks" id="c3-checks"></table>
+   <p class="note">Wellenwerkstoff AISI 1020 (Sy 350 MPa, Se 210 MPa). Ermüdung nach Goodman, Soderberg, Gerber und ASME-Ellipse nachgewiesen.</p>
+  </div>
+  <div class="panel">
+   <h2>Ein Grat von 20 µm kann ein Drittel der Schraubenvorspannkraft kosten</h2>
+   <p>Kupplungsschraube 5/16-18 UNC, verbleibende Vorspannkraft, nachdem sich die Verbindung durch einen eingeebneten Grat gesetzt hat.</p>
+   <div class="bars" id="c3-preload"></div>
+   <p class="note">Anfangsvorspannkraft 15,1 kN (0,7 Sy, Festigkeitsklasse 8.8), Schraubensteifigkeit ≈ 270 N/µm. Empfohlenes Anziehdrehmoment: 24 N·m trocken, 18 N·m geschmiert. Saubere, entgratete Auflageflächen sind genauso wichtig wie das Drehmoment.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Hier beginnen die Nachweise: das Freikörperbild</h2>
+   <p>Mein Freikörperbild des gesamten Wellenstrangs, vom Motor bis zum letzten Gebläse.</p>
+   <div class="shots one">
+  <figure><img src="../img/daikin-fbd.jpg" alt="Gewichte der motorseitigen Teile, der Kupplung und der vier Gebläse entlang der Welle (N) sowie die beiden Lagerreaktionen R1 und R2, Abstände in Zoll."><figcaption>Gewichte der motorseitigen Teile, der Kupplung und der vier Gebläse entlang der Welle (N) sowie die beiden Lagerreaktionen R1 und R2, Abstände in Zoll.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Mein Anteil im Team</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Lasten.</b> Die Motorleistung über den Drehzahlbereich in Drehmoment umgerechnet (3,6 bis 10,7 N·m), das Gewicht jedes Bauteils abgeschätzt und das Freikörperbild des gesamten Wellenstrangs gezeichnet, insgesamt etwa 271 N.</div>
+    <div><b>Wellen.</b> Querkraft- und Biegemomentenverläufe erstellt, dann die statische Festigkeit nach Tresca und von Mises und die Dauerfestigkeit mit vier Mittelspannungskriterien nachgewiesen.</div>
+    <div><b>Verbindungen.</b> Passfedern auf Scherung und Flächenpressung ausgelegt, die Kupplungsnabe geprüft, das Anziehdrehmoment festgelegt und modelliert, wie Grate in der Trennfuge die Vorspannkraft verringern.</div>
+    <div><b>Elastomer, Lager, Schwingungen.</b> Den Gummistern gegen seine zulässige Spannung geprüft, die Lager nach L10-Lebensdauer ausgewählt und die kritische Drehzahl der Welle berechnet.</div>
+    <div><b>FEM, mit dem Team.</b> Die STEP-Baugruppe des Lieferanten in ANSYS Mechanical importiert: 11 Körper, reibungsbehaftete und verbundene Kontakte, Schwerkraft, Drehmoment und Drehzahl, etwa 73.000 Knoten.</div>
+   </div>
+   <ul class="tools"><li>SolidWorks</li><li>ANSYS Mechanical</li><li>Freikörperbilder</li><li>Goodman / Soderberg / Gerber</li><li>Von Mises, Tresca</li><li>Lagerlebensdauer L10</li><li>Kritische Drehzahl</li><li>Schraubenvorspannung</li></ul>
+  </div>
+  <div class="panel">
+   <h2>Mein Konstruktionsvorschlag</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>1 · Kupplungsstern auf Polyurethan umstellen.</b> Das SBR-Gummielement arbeitet bei etwa 4,75 MPa, am oberen Ende seines Bereichs von 2 bis 5 MPa, und liegt im HVAC-Betrieb auch nahe an seiner Temperaturgrenze. Polyurethan (5 bis 15 MPa) bietet echte Reserve.</div>
+    <div><b>2 · Die freie Wellenlänge verkürzen.</b> Der größte Teil des Biegemoments baut sich entlang der langen Gebläsewelle auf und erreicht sein Maximum nahe dem zweiten Lager, das etwa drei Viertel der Last trägt. Dieses Lager näher zu setzen oder ein Zwischenlager zwischen den Gebläsen einzufügen, senkt das Moment am stärksten.</div>
+    <div><b>3 · Die Schraubenverbindung absichern.</b> Anziehdrehmoment sowie entgratete, saubere Auflageflächen vorschreiben, da wenige Mikrometer Setzen einen großen Teil der Vorspannkraft kosten.</div>
+    <div><b>4 · Das Drehzahlfenster einhalten.</b> Die erste kritische Drehzahl liegt bei etwa 3.640 min⁻¹, dem 2,4-Fachen der höchsten Betriebsdrehzahl, sodass der Antrieb fern der Resonanz läuft; jede Drehzahlerhöhung sollte neu geprüft werden.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Was ich gelernt habe</h2>
+  <div class="steps">
+   <div><b>Die Schwachstelle ist selten das offensichtliche Teil.</b> Die Stahlwellen hatten Reserve; der Gummistern und ein Grat unter einem Schraubenkopf nicht.</div>
+   <div><b>Einheiten und Annahmen entscheiden das Ergebnis.</b> Zoll und SI-Einheiten zu mischen oder den falschen Abstand zu wählen, kann einen Nachweis von sicher auf versagt kippen. Deshalb braucht jedes Handergebnis einen zweiten Weg, etwa FEM.</div>
+   <div><b>Für den Einsatz auslegen, nicht für die Zeichnung.</b> Zwanzig Jahre Dauerbetrieb bedeuten Milliarden Umdrehungen; Ermüdung, Temperatur und Montagequalität zählen mehr als die statische Last.</div>
+  </div>
+  <div class="scope">
+   <p><b>Umfang.</b> Eine einsemestrige Industrie-Challenge von DAIKIN im Kurs Maschinenelemente. Teamprojekt: Innerhalb des Teams habe ich die Berechnungen, die Konstruktion und den Vorschlag erarbeitet. Teilenummern und Zeichnungen des Lieferanten werden nicht gezeigt.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Portfolio, Projekt 3 von 6</div></footer>
+
+<script>
+{
+const figs=[['3/4 HP','EC-Motor, 500 bis 1.500 min⁻¹, bis 10,7 N·m'],['4','Gebläse auf einer 1,7 m langen Hohlwelle, zwei Lager'],['2,4×','Abstand zwischen Höchstdrehzahl und erster kritischer Drehzahl'],['~73k','Knoten in unserem ANSYS-Modell der gesamten Baugruppe']];
+document.getElementById('c3-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['EC-Motor','3/4 HP','',''],['Motor­welle','Ø 0,5 in voll','',''],['Klauen­kupplung','SBR-Stern','An der Spannungs­grenze',1],['Gebläse­welle','Ø 1,25 in hohl','Lange freie Länge',1],['Gebläse 1–2','je ~39 N','',''],['Lager 1','~23 % der Last','',''],['Gebläse 3','','',''],['Lager 2','~77 % der Last','Höchste Last, maximales Moment',1],['Gebläse 4','fliegend','','']];
+document.getElementById('c3-line').innerHTML=steps.map(s=>`<li class="${s[3]?'hot':''}"><span class="dot"></span><span class="st">${s[0]}</span>${s[1]?`<span class="sub">${s[1]}</span>`:''}${s[2]?`<span class="df">${s[2]}</span>`:''}</li>`).join('');
+const checks=[['Motorwelle, statisch (von Mises)','n ≈ 4,7','ok','Sicher'],['Motorwelle, Ermüdung (Goodman)','n ≈ 2,4','ok','Sicher'],['Passfedern, Scherung und Pressung','3,6 / 7,3 ksi','ok','Sicher'],['Kupplungsnabe, Scherung','≈ 0,6 ksi','ok','Sicher'],['Kupplungsstern, SBR','4,75 von 2–5 MPa','bad','An der Grenze'],['Lager, SKF Reihe 6200','C/P ≈ 73','ok','Lange Lebensdauer'],['Kritische Drehzahl','3.640 vs. 1.500 min⁻¹','ok','Keine Resonanz']];
+document.getElementById('c3-checks').innerHTML='<tr><th>Element und Nachweis</th><th>Ergebnis</th><th>Status</th></tr>'+checks.map(c=>`<tr><td>${c[0]}</td><td class="v">${c[1]}</td><td class="${c[2]}">${c[3]}</td></tr>`).join('');
+const pre=[['Kein Setzen',100],['Grat 20 µm',64.3],['Grat 30 µm',46.4],['Grat 40 µm',28.6]];
+document.getElementById('c3-preload').innerHTML=pre.map((r,i)=>`<span>${r[0]}</span><span class="b"><span class="${i?'r':''}" style="width:${r[1]}%"></span></span><span class="v">${String(r[1]).replace('.',',')} %</span>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c4">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Projekt · ANMARK3D Industrie-Challenge, Tec de Monterrey · 2026</span>
+   <h1>Farbe und Additiv änderten die Festigkeit der gedruckten Teile nicht, und genau das war die Antwort</h1>
+   <p class="lede">Ein 3D-Druck-Unternehmen wollte wissen, ob Filamentfarbe und ein Additiv die Zugfestigkeit von PLA-Teilen verändern. Wir haben einen randomisierten vollfaktoriellen Versuch mit 30 gedruckten Proben durchgeführt und in Minitab ausgewertet. Die Daten zeigten keinen signifikanten Effekt: Die Streuung zwischen den Proben war weit größer als jeder Unterschied zwischen den Einstellungen.</p>
+  </div>
+  <div class="figs" id="c4-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Der Versuch, von der Frage bis zur Schlussfolgerung</h3>
+  <ol class="line" id="c4-line"></ol>
+  <div class="key"><span>Vollfaktoriell 2 × 3, fünf Wiederholungen pro Kombination, Versuchsreihenfolge in Minitab randomisiert</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel chart">
+   <h2>Jede Kombination liegt im selben Band</h2>
+   <p>Zugfestigkeit pro Kombination: Mittelwert (Punkt) und Spannweite der fünf Proben (Linie).</p>
+   <div id="c4-cells"></div>
+   <p class="note">Festigkeit berechnet aus dem Kraftverlauf der Zugprüfmaschine und dem Nennquerschnitt der Probe. Die Unterschiede zwischen den Mittelwerten (unter 8 Einheiten) sind klein gegenüber der Streuung innerhalb jeder Gruppe (etwa 16 Einheiten Standardabweichung).</p>
+  </div>
+  <div class="panel chart">
+   <h2>Kein Faktor ist auch nur annähernd signifikant</h2>
+   <p>ANOVA-p-Werte für jeden Term; ein Term ist nur unterhalb der 0,05-Linie relevant.</p>
+   <div id="c4-pvals"></div>
+   <p class="note">Allgemeines vollfaktorielles Modell in Minitab. Modell-R² ≈ 2,4 %: Fast die gesamte Variation ist Streuung von Probe zu Probe, nicht die Faktoren.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Was ich getan habe</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Die Frage fassen.</b> Die Frage des Unternehmens in eine Zielgröße (Zugfestigkeit), zwei Faktoren und deren Stufen übersetzt: zwei Filamentfarben sowie kein Additiv, 5 % oder 10 % Additiv.</div>
+    <div><b>Planen.</b> Einen vollfaktoriellen 2 × 3-Versuchsplan mit fünf Wiederholungen (30 Versuche) erstellt und die Reihenfolge von Minitab randomisieren lassen, damit Zeit- und Maschinendrift keine Einstellung verfälschen.</div>
+    <div><b>Messen.</b> Die Rohdaten der Zugversuche (Zeit, Weg, Kraft) zu Spannungswerten und der Zugfestigkeit jeder Probe verarbeitet.</div>
+    <div><b>Analysieren.</b> Das faktorielle Modell angepasst und ANOVA, Residuendiagramme sowie Haupteffekt- und Wechselwirkungsdiagramme ausgewertet.</div>
+   </div>
+   <ul class="tools"><li>Statistische Versuchsplanung</li><li>Vollfaktoriell</li><li>Randomisierung</li><li>Minitab</li><li>ANOVA</li><li>Haupteffekt- und Wechselwirkungsdiagramme</li><li>Zugprüfung</li></ul>
+  </div>
+  <div class="panel">
+   <h2>Was das für das Unternehmen bedeutet</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Kein Nachteil durch Farbe oder Additiv.</b> In diesem Bereich kann das Unternehmen Farbe und Additiv nach Optik, Kosten oder Druckbarkeit wählen, ohne eine Festigkeitsänderung erwarten zu müssen.</div>
+    <div><b>Stattdessen die Streuung angehen.</b> Der eigentliche Hebel ist die Variation zwischen den Proben. Druckparameter, Orientierung, Schichthaftung und Probenvorbereitung sind die nächsten Kandidaten.</div>
+    <div><b>Die nächste Runde mit Blick auf die Teststärke planen.</b> Bei so viel Streuung bräuchte man für einen kleinen Effekt mehr Wiederholungen oder einen stabileren Prozess. Eine kurze Power-Analyse sollte vor dem nächsten Versuch den Stichprobenumfang festlegen.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Was ich gelernt habe</h2>
+  <div class="steps">
+   <div><b>„Nicht signifikant“ ist ein Ergebnis.</b> Es bewahrt das Unternehmen davor, einen Prozess für einen Effekt zu ändern, den es nicht gibt.</div>
+   <div><b>Die Streuung setzt die Grenze.</b> Bevor man Einstellungen vergleicht, muss man wissen, wie stark Teile bei einer Einstellung schwanken; sonst ist jeder Vergleich geraten.</div>
+   <div><b>Immer randomisieren.</b> Eine randomisierte Versuchsreihenfolge ist eine günstige Absicherung gegen Drift, die sonst wie ein Effekt aussehen würde.</div>
+  </div>
+  <div class="scope">
+   <p><b>Umfang.</b> Eine Team-Challenge im Kurs Schadensanalyse und -vermeidung, gemeinsam mit ANMARK3D. Die Seite zeigt unseren Versuchsplan, unsere Daten und Schlussfolgerungen.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Portfolio, Projekt 4 von 6</div></footer>
+
+<script>
+{
+const figs=[['30','gedruckte Proben bis zum Bruch geprüft'],['2 × 3','Faktoren: Farbe × Additiv (0, 5, 10 %)'],['p > 0,5','für Farbe, Additiv und ihre Wechselwirkung'],['2,4 %','der Variation durch die Faktoren erklärt']];
+document.getElementById('c4-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Frage','ändern Farbe oder Additiv die Festigkeit?'],['Faktoren','Farbe ×2, Additiv ×3'],['Plan','vollfaktoriell, 5 Wiederholungen'],['Randomisieren','30 Versuche in zufälliger Reihenfolge'],['Prüfen','Zugversuch bis zum Bruch'],['ANOVA','faktorielles Modell in Minitab'],['Ergebnis','kein signifikanter Effekt']];
+document.getElementById('c4-line').innerHTML=steps.map(s=>`<li><span class="dot"></span><span class="st">${s[0]}</span><span class="sub">${s[1]}</span></li>`).join('');
+const cells=[['Kein Additiv · Farbe 1',236.3,219.7,277.8],['Kein Additiv · Farbe 2',234.2,217.0,258.7],['5 % Additiv · Farbe 1',237.6,213.9,270.6],['5 % Additiv · Farbe 2',233.2,218.7,254.8],['10 % Additiv · Farbe 1',234.5,221.9,249.2],['10 % Additiv · Farbe 2',230.0,211.2,250.9]];
+const W=560,rh=38,lw=170,pr=48,H=cells.length*rh+34,lo=200,hi=290;
+const x=v=>lw+(v-lo)/(hi-lo)*(W-lw-pr);
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mittelwert und Spannweite der Zugfestigkeit für sechs Kombinationen, alle Mittelwerte zwischen 230 und 238">`;
+[200,220,240,260,280].forEach(v=>{s+=`<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="${H-24}" stroke="var(--rule)"/><text x="${x(v)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${v}</text>`});
+cells.forEach((c,i)=>{const y=i*rh+18;s+=`<text x="0" y="${y+4}" font-size="13" fill="var(--ink)">${c[0]}</text><line x1="${x(c[2])}" x2="${x(c[3])}" y1="${y}" y2="${y}" stroke="var(--teal)" stroke-width="3" stroke-linecap="round" opacity=".45"/><circle cx="${x(c[1])}" cy="${y}" r="6" fill="var(--teal)"/><text x="${W}" y="${y+4}" text-anchor="end" font-size="13" fill="var(--ink)" style="font-variant-numeric:tabular-nums">${c[1].toFixed(1).replace('.',',')}</text>`});
+document.getElementById('c4-cells').innerHTML=s+'</svg>';
+const pv=[['Farbe',0.565],['Additiv',0.900],['Farbe × Additiv',0.985]];
+const W2=560,H2=pv.length*46+40,lw2=150,x2=v=>lw2+v*(W2-lw2-60);
+let t=`<svg viewBox="0 0 ${W2} ${H2}" role="img" aria-label="p-Werte: Farbe 0,565, Additiv 0,900, Wechselwirkung 0,985, alle weit über 0,05">`;
+[0,0.25,0.5,0.75,1].forEach(v=>{t+=`<line x1="${x2(v)}" x2="${x2(v)}" y1="0" y2="${H2-24}" stroke="var(--rule)"/><text x="${x2(v)}" y="${H2-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${String(v).replace('.',',')}</text>`});
+pv.forEach((p,i)=>{const y=i*46+10;t+=`<text x="0" y="${y+16}" font-size="13" fill="var(--ink)">${p[0]}</text><rect x="${lw2}" y="${y+2}" width="${x2(p[1])-lw2}" height="20" rx="2" fill="var(--teal)"/><text x="${x2(p[1])+8}" y="${y+17}" font-size="13" fill="var(--ink)">${p[1].toFixed(3).replace('.',',')}</text>`});
+t+=`<line x1="${x2(.05)}" x2="${x2(.05)}" y1="0" y2="${H2-24}" stroke="#c8372d" stroke-width="2"/><text x="${x2(.05)+4}" y="${H2-28}" font-size="12" fill="#c8372d">0,05</text>`;
+document.getElementById('c4-pvals').innerHTML=t+'</svg>';
+}
+</script>
+
+</div>
+<div class="case" id="c5">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Projekt · Lean Six Sigma Green Belt, VantTEC-Labor für autonome Fahrzeuge · 2026</span>
+   <h1>Von 15 Minuten Suche nach jedem Werkzeug auf unter 3 Minuten</h1>
+   <p class="lede">Mein individuelles Green-Belt-Projekt, in der Praxis umgesetzt. Fünf studentische Teams, die autonome Fahrzeuge bauen, teilten sich ein Labor, und niemand fand Werkzeuge oder Teile. Ich habe die Einführung von 5S und visuellem Management geleitet und den Kontrollplan geschrieben, um sie aufrechtzuerhalten.</p>
+  </div>
+  <div class="figs" id="c5-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Die 5S-Einführung, die ich über acht Wochen geplant und geleitet habe</h3>
+  <ol class="line" id="c5-line"></ol>
+  <div class="key"><span>Aus meinem Gantt. Nach der Planung lagen die Schritte bei den Teamleitern und der Laborverwaltung; ich habe alle fünf Teams koordiniert.</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Suchzeit um etwa 80 % verkürzt</h2>
+   <p>Durchschnittliche Zeit, um ein Werkzeug, Material oder Bauteil zu finden, in Minuten.</p>
+   <div class="ba"><div><b>15+</b><span style="height:80%;background:#c8372d"></span></div><div><b>&lt; 3</b><span style="height:16%;background:var(--teal)"></span></div></div>
+   <div class="blab"><span>Vorher: keine festen Plätze, keine Beschriftung</span><span>Nachher: feste, beschriftete Plätze</span></div>
+   <p class="note">Gemessen mit zeitgestoppten Blind-Suchtests gemäß Kontrollplan (SOP-06 und SOP-10).</p>
+  </div>
+  <div class="panel">
+   <h2>Die Grundursache: Nichts war standardisiert</h2>
+   <p>Mein Ishikawa-Diagramm für „Laborbestand außer Kontrolle“, mit der stärksten Ursache in jedem Zweig.</p>
+   <div class="bars" id="c5-ishi"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Das Labor, in den Projektfotos</h2>
+   <p>Fotos aus meiner Green-Belt-Präsentation, in der Reihenfolge der 5S-Schritte.</p>
+   <div class="shots">
+  <figure><img src="../img/vt-start.jpg" alt="Ausgangslage: Werkzeuge und Teile auf einem gemeinsamen Tisch liegen gelassen."><figcaption>Ausgangslage: Werkzeuge und Teile auf einem gemeinsamen Tisch liegen gelassen.</figcaption></figure>
+  <figure><img src="../img/vt-sort.jpg" alt="Sortieren: alles ausgelegt, um es zu klassifizieren und zu behalten oder auszusortieren."><figcaption>Sortieren: alles ausgelegt, um es zu klassifizieren und zu behalten oder auszusortieren.</figcaption></figure>
+  <figure><img src="../img/vt-drawers.jpg" alt="Systematisieren: beschriftete Schubladen für Kleinteile."><figcaption>Systematisieren: beschriftete Schubladen für Kleinteile.</figcaption></figure>
+  <figure><img src="../img/vt-clear.jpg" alt="Säubern: ein aufgeräumter Arbeitsbereich."><figcaption>Säubern: ein aufgeräumter Arbeitsbereich.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Was ich getan habe</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Define.</b> Den A3-Bericht, eine 5W2H-Problembeschreibung und ein SMART-Ziel erstellt: Suchzeit von über 15 Minuten auf unter 3, innerhalb von 12 bis 16 Wochen und ohne größere Investitionen.</div>
+    <div><b>Measure.</b> Den aktuellen Such- und Nutzungsprozess als Swimlane dargestellt und den Engpass gefunden: visuelle Suche ohne feste Plätze, ohne Beschriftung und ohne Rückgaberegel, sodass sich das Chaos selbst verstärkte.</div>
+    <div><b>Analyse.</b> Ein Ishikawa-Diagramm über sechs Kategorien erstellt; jeder Zweig wies auf fehlende Standards für Lagerung, Kennzeichnung und Rückgabe.</div>
+    <div><b>Improve.</b> Ein Brainstorming mit sechs Mitgliedern durchgeführt (18 Ideen), 5S mit visuellem Management ausgewählt und die Einführung in einem 8-Wochen-Gantt mit Verantwortlichen geplant.</div>
+    <div><b>Control.</b> Einen Kontrollplan mit 10 Punkten geschrieben, SOP-01 bis SOP-10, jeweils mit Grenzwerten, Messmethode, Häufigkeit, Verantwortlichem und Reaktionsregel.</div>
+   </div>
+   <ul class="tools"><li>A3</li><li>5W2H</li><li>SMART-Ziele</li><li>Swimlane</li><li>Ishikawa</li><li>Brainstorming</li><li>Gantt</li><li>5S</li><li>Visuelles Management</li><li>Kontrollplan</li></ul>
+  </div>
+  <div class="panel">
+   <h2>Wie der Erfolg gehalten wird</h2>
+   <p>Ausgewählte Punkte aus meinem Kontrollplan.</p>
+   <table class="ctrl" id="c5-ctrl"></table>
+   <p class="note">Der Verkauf nicht benötigter Geräte, die beim Sortieren gefunden wurden, bringt etwa 2.000 MXN (≈ 115 USD) pro Jahr, die für Verbrauchsmaterial wie 3D-Druck-Filament genutzt werden.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Was ich gelernt habe</h2>
+  <div class="steps">
+   <div><b>Kleine Verschwendung summiert sich.</b> Fünfzehn Minuten pro Suche, mal viele Personen und fünf Projekte, sind ein echter Produktivitätsverlust, versteckt im Alltag.</div>
+   <div><b>Physische Ordnung ist die leichte Hälfte.</b> Etiketten und Regale dauern Tage; sie zu halten, braucht Regeln, Audits und Menschen, die für jeden Bereich verantwortlich sind.</div>
+   <div><b>Führen ohne Weisungsbefugnis.</b> Fünf Teams zu koordinieren, die mir nicht unterstellt sind, hieß, gemeinsame Regeln zu vereinbaren statt Anweisungen zu geben.</div>
+  </div>
+  <div class="scope">
+   <p><b>Umfang.</b> Individuelles Green-Belt-Projekt, Mai 2026, abgeschlossen für meine Lean Six Sigma Green Belt Zertifizierung bei International Lean Six Sigma (ILSS). Die Einsparung ist klein und ehrlich angegeben: Der Hauptgewinn ist Zeit, nicht Geld.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Portfolio, Projekt 5 von 6</div></footer>
+
+<script>
+{
+const figs=[['15+ → <3','Minuten, um ein Werkzeug zu finden, vorher und nachher'],['~80 %','weniger Suchzeit'],['5','studentische Projektteams in einem Labor'],['10','Standards im Kontrollplan, SOP-01 bis SOP-10']];
+document.getElementById('c5-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Planen','Umfang, Verantwortliche, Ausgangswert','Woche 1'],['Sortieren','Unnötiges entfernen','Wochen 1–2'],['Systematisieren','feste Plätze, Bodenmarkierungen','Wochen 2–4'],['Kennzeichnen','visuelle Kennung und Codes','Wochen 3–4'],['Säubern','Reinigung am Ende jeder Sitzung','Wochen 4–5'],['Standardisieren','Rückgaberegeln, Schulung','Wochen 5–7'],['Selbstdisziplin','Audits, erneute Zeitmessung','Wochen 6–8']];
+document.getElementById('c5-line').innerHTML=steps.map(s=>`<li><span class="dot"></span><span class="st">${s[0]}</span><span class="sub">${s[1]}</span><span class="wk">${s[2]}</span></li>`).join('');
+const ishi=[['Methode','Kein Lagerstandard, kein Rückgabeprotokoll, kein 5S'],['Mensch','Teile am falschen Ort abgelegt; häufiger Mitgliederwechsel'],['Material','Kleine, ähnlich aussehende Teile, unbeschriftet, von 5 Teams genutzt'],['Maschine','Keine Bestandssoftware oder Nachverfolgung; Kisten ohne Kennung'],['Messung','Suchzeit und Ausleihen nie gemessen oder erfasst'],['Umwelt','Beengter gemeinsamer Raum, Lager auf viele Zonen verteilt']];
+document.getElementById('c5-ishi').innerHTML=ishi.map(r=>`<b>${r[0]}</b><span>${r[1]}</span>`).join('');
+const ctrl=[['SOP-01','Sortieren','0 unnötige Teile; wöchentliches Red-Tag-Audit'],['SOP-02','Feste Plätze','100 % der Teile an einem beschrifteten Platz; wöchentliche Prüfung'],['SOP-05','Rückgabe','Werkzeuge innerhalb von 10 min nach Gebrauch zurück; Ausleihliste'],['SOP-06','Suchzeit','≤ 2 min im monatlichen Blindtest; Ursachenanalyse bei Überschreitung'],['SOP-08','5S-Audit','Punktzahl ≥ 80/100; Maßnahmenplan innerhalb von 5 Tagen unter 60'],['SOP-10','Abschlussvalidierung','Zeitgestoppte Tests gegen Ausgangswert bei Projektabschluss']];
+document.getElementById('c5-ctrl').innerHTML='<tr><th>SOP</th><th>Regelt</th><th>Grenzwert und Prüfung</th></tr>'+ctrl.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td><td>${c[2]}</td></tr>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c6">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Projekt · DMG MORI und Rosswag, Industrieprojekt an der TH Brandenburg · 2026–27, laufend</span>
+   <h1>Messdaten aus dem Qualitätslabor rechtzeitig zum Werker bringen</h1>
+   <p class="lede">Ein Industrieprojekt im Fünferteam für DMG MORI, mit dem Schmiedeunternehmen Rosswag als Endkunden. Heute liegen die Ergebnisse der ZEISS-Messmaschinen in einer Qualitätsdatenbank; wir entwickeln eine Tulip-Shopfloor-App, die Werkern anzeigt, wann ein Teil außerhalb der Toleranz liegt und was als Nächstes zu tun ist. Ich leite das Projekt und den Kundenkontakt und gestalte die Benutzeroberfläche.</p>
+  </div>
+  <div class="figs" id="c6-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Der Datenweg, den wir aufbauen, von der Messmaschine bis zur Entscheidung des Werkers</h3>
+  <ol class="line" id="c6-line"></ol>
+  <div class="key"><span><i class="f"></i>Teil, den ich leite</span><span><i></i>Teil unter Leitung von Teamkollegen</span><span><i class="r"></i>Wo ein Ergebnis außerhalb der Toleranz einen Alarm auslöst</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel tl">
+   <h2>Ein 17-Wochen-Plan in Sprints</h2>
+   <p>Hauptphasen und Meilensteine, Oktober 2026 bis Januar 2027.</p>
+   <div id="c6-tl"></div>
+   <p class="note">Wöchentliche Termine mit dem Product Owner von DMG MORI; keine Projektarbeit über die Weihnachtspause. Plan in unserem Team-Gantt mit Verantwortlichen und einem Risikoregister.</p>
+  </div>
+  <div class="panel">
+   <h2>Meine Rolle im Fünferteam</h2>
+   <p>Rollen wie in unserem Projektplan vereinbart.</p>
+   <table class="team" id="c6-team"></table>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Wie wir das Projekt steuern</h2>
+   <p>Unser Team-Board in Microsoft Planner, nach PDCA-Phasen geordnet.</p>
+   <div class="shots one">
+  <figure><img src="../img/dmg-planner.jpg" alt="Aufgaben und Verbesserungswerkzeuge in den Spalten Plan, Do, Check und Adjust, mit Verantwortlichen und Terminen."><figcaption>Aufgaben und Verbesserungswerkzeuge in den Spalten Plan, Do, Check und Adjust, mit Verantwortlichen und Terminen.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Was ich mache</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Die Kundenseite führen.</b> Wöchentliche Termine mit dem Product Owner von DMG MORI und das Anforderungsgespräch mit Rosswag. Dafür habe ich die Agenda und einen Katalog mit 18 Fragen vorbereitet: Datenzugriff, Vertraulichkeit, der heutige Ablauf bei Toleranzüberschreitungen, die Entscheidungen des Werkers und wie Erfolg gemessen wird.</div>
+    <div><b>Den Umfang festlegen.</b> Die Antworten in einen MVP-Umfang mit MoSCoW-Prioritäten und die KPIs übersetzt, die die App zeigen soll, zur Freigabe durch den Product Owner.</div>
+    <div><b>Die Oberfläche gestalten.</b> Wireframes für Werker- und Ingenieursbildschirme, danach die Umsetzung in Tulip: Teileauswahl, i.O./n.i.O.-Ansicht gegen Toleranzen und Alarme.</div>
+    <div><b>Präsentieren und übergeben.</b> Zwischen- und Abschlusspräsentation mit Live-Demo, das Benutzerhandbuch für Werker und die Übergabe an den Kunden.</div>
+   </div>
+   <ul class="tools"><li>Tulip</li><li>ZEISS PiWeb</li><li>ZEISS-CALYPSO-Daten</li><li>Scrum</li><li>Microsoft Planner</li><li>MoSCoW</li><li>Wireframing</li><li>SPC / Cp, Cpk</li><li>Gantt und Risikoregister</li></ul>
+  </div>
+  <div class="panel">
+   <h2>Zentrale Fragen, die wir früh klären mussten</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Datenzugriff.</b> Erreichen wir den PiWeb-Server, oder müssen wir mit einem Export arbeiten? Wir haben das MVP mit exportierten oder synthetischen Daten geplant, damit das Projekt nicht am IT-Zugang hängen bleibt.</div>
+    <div><b>Vertraulichkeit.</b> Dürfen Messdaten in der Tulip-Cloud gespeichert werden, und müssen sie anonymisiert werden?</div>
+    <div><b>Die Entscheidung des Werkers.</b> Soll die App bei einem Teil außerhalb der Toleranz Freigabe, Nacharbeit, Ausschuss, Maschinenstopp oder das Rufen der Qualität unterstützen, und wer sieht es heute?</div>
+    <div><b>Erfolg.</b> Welcher Ausgangswert (Ausschuss pro Monat, Reaktionszeit auf eine Abweichung, OEE) belegt, dass die App etwas verändert hat?</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Was ich gerade lerne</h2>
+  <div class="steps">
+   <div><b>Erst nach den Daten fragen, dann gestalten.</b> Zugriff, Format und Vertraulichkeit bestimmen viel stärker als Funktionen, was sich bauen lässt.</div>
+   <div><b>Für den Menschen an der Maschine gestalten.</b> Ein Alarm nützt nur, wenn der Werker weiß, was als Nächstes zu tun ist.</div>
+   <div><b>Führen in der deutschen Industrie.</b> Wöchentliche Kundentermine und ein internationales Fünferteam in einem agilen Rahmen leiten.</div>
+  </div>
+  <div class="scope">
+   <p><b>Umfang.</b> Laufendes Projekt: Die Abschlusspräsentation ist am 15. Januar 2027, die Übergabe am 29. Januar. Diese Seite zeigt den Plan, meine Rolle und den bisherigen Stand, keine Endergebnisse. Es werden keine Kundendaten gezeigt.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Portfolio, Projekt 6 von 6</div></footer>
+
+<script>
+{
+const figs=[['17','Wochen vom Kick-off bis zur Übergabe'],['5','Studierende, fünf Rollen, ein Scrum-Team'],['3','Unternehmen: DMG MORI, Rosswag, ZEISS-Daten'],['18','Fragen, die ich für das Kundengespräch vorbereitet habe']];
+document.getElementById('c6-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['KMG-Messung','ZEISS CALYPSO',''],['PiWeb-Server','Qualitätsdatenbank',''],['Konnektor','Tulip ↔ PiWeb-API',''],['Tulip Tables','Datenmodell',''],['Werker-App','Bildschirme und UI','mine'],['i.O./n.i.O.-Prüfung','gegen Tole­ranzen','hot'],['Entscheidung','Freigabe, Nacharbeit, Ausschuss','mine']];
+document.getElementById('c6-line').innerHTML=steps.map(s=>`<li class="${s[2]}"><span class="dot"></span><span class="st">${s[0]}</span><span class="sub">${s[1]}</span></li>`).join('');
+const ph=[['Onboarding und Setup',1,3],['Anforderungen, MVP-Umfang',4,3],['Daten aus PiWeb',4,11],['UI-Design und Umsetzung',6,4],['App-Logik und Analytik',6,9],['Test und Validierung',11,5],['Präsentationen, Übergabe',8,10]];
+const ms=[[1,'Kick-off'],[5,'Kunde'],[9,'Halbzeit'],[15,'Ende'],[17,'Übergabe']];
+const W=560,lw=180,rh=26,top=10,H=top+ph.length*rh+52,wk=(W-lw-10)/17,x=w=>lw+(w-1)*wk;
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="17-Wochen-Plan mit sieben Phasen und Meilensteinen in den Wochen 1, 5, 9, 15 und 17">`;
+s+=`<rect x="${x(12)}" y="0" width="${wk*2}" height="${top+ph.length*rh}" fill="var(--panel)"/><text x="${x(13)}" y="${top+ph.length*rh-4}" text-anchor="middle" font-size="11" fill="var(--mute)">Pause</text>`;
+ph.forEach((p,i)=>{const y=top+i*rh;s+=`<text x="0" y="${y+15}" font-size="12.5" fill="var(--ink)">${p[0]}</text><rect x="${x(p[1])}" y="${y+4}" width="${p[2]*wk-2}" height="14" rx="2" fill="var(--teal)" opacity="${i==1||i==3?1:.45}"/>`});
+const yb=top+ph.length*rh+8;
+s+=`<line x1="${lw}" x2="${W-10}" y1="${yb}" y2="${yb}" stroke="var(--ink)"/>`;
+ms.forEach(m=>{const cx=x(m[0])+wk/2;s+=`<rect x="${cx-5}" y="${yb-5}" width="10" height="10" transform="rotate(45 ${cx} ${yb})" fill="var(--ink)"/><text x="${m[0]>=15?cx+5:cx}" y="${yb+22}" text-anchor="${m[0]>=15?'end':'middle'}" font-size="11" fill="var(--mute)">${m[1]}</text>`});
+document.getElementById('c6-tl').innerHTML=s+'</svg>';
+const team=[['Ich','Projektleitung und Kundenkontakt; UI/UX-Design',1],['Teamkollege','Planung, Controlling und Dokumentation',0],['Teamkollege','Daten- und Integrationsingenieur (ZEISS PiWeb)',0],['Teamkollege','Scrum Master; SPC- und Lean-Six-Sigma-Analytik',0],['Teamkollege','Tulip-App-Logik, Trigger und Alarme',0]];
+document.getElementById('c6-team').innerHTML='<tr><th>Wer</th><th>Rolle</th></tr>'+team.map(t=>`<tr class="${t[2]?'me':''}"><td>${t[0]}</td><td>${t[1]}</td></tr>`).join('');
+}
+</script>
+
+</div>
+<div class="fr"><section class="sheet close-sheet">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Weiterbildung und Zertifikate</h2>
+   <dl class="spec" id="certs"></dl>
+  </div>
+  <div class="panel">
+   <h2>Kontakt</h2>
+   <p>Ich suche ein Praktikum und/oder eine Abschlussarbeit in Deutschland in Fertigung, Qualität oder Produktentwicklung, am liebsten in der Automobilindustrie. Mein Visum erlaubt während des Studiums bis zu 140 Arbeitstage im Jahr.</p>
+   <div class="contact">
+    <p><b>Joshua G. Martínez Zamora</b><br>Brandenburg an der Havel, Deutschland</p>
+    <p><a href="mailto:joshua.mtzz.2005@gmail.com">joshua.mtzz.2005@gmail.com</a><br><a href="https://linkedin.com/in/joshua-martinez-zamora-3ba08b355">linkedin.com/in/joshua-martinez-zamora-3ba08b355</a></p>
+   </div>
+   <p class="mute" style="margin-top:18px;font-size:14px">Studentische Teams: VantTEC (autonome Fahrzeuge, Finanzleiter), Electratón und FSAE (Formula Student), Tec Consulting Club, Maschinenbaukongress IMPULSO.</p>
+   <p class="mute" style="margin-top:8px;font-size:14px">Ehrenamt, 2022 – 2023: Nachhilfe in Spanisch, Mathematik und Englisch für Schüler von 7 bis 18 Jahren und Renovierung von Schulbereichen für Kinder von 7 bis 10 Jahren.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="sheet" style="border:0"><div class="wrap">Joshua G. Martínez Zamora · Maschinenbau, Tecnológico de Monterrey und TH Brandenburg · Ingenieurportfolio</div></footer>
+
+
+</div>
+<script>
+{
+const facts=[['6','Industrieprojekte, fünf davon mit Unternehmenspartnern'],['Green Belt','Lean Six Sigma, ILSS, 2026'],['3','Sprachen: Spanisch, Englisch, Deutsch']];
+document.getElementById('facts').innerHTML=facts.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const skills=[['CAD / CAE','SolidWorks, ANSYS Mechanical, ANSYS Fluent (CFD), GD&T'],['Qualität und Lean','DMAIC, 8D, SIPOC, FMEA, Ursachenanalyse, 5S, Gemba Walks, TPM, FTQ- / DPMO-Tracking'],['Statistik','Minitab: DOE, ANOVA, Pareto'],['Werkstoffe, Schäden','Fraktographie, Härteprüfung, Licht­mikroskopie (Metallo­graphie), REM'],['Maschinenelemente','Wellen, Passfedern, Schrauben­verbindungen, Lager, Kupplungen, Ermüdung, kritische Drehzahl'],['Projektmanagement','SCRUM, APQP, Gantt, Siemens PLM, Microsoft Planner'],['Finanzen','Budgetplanung, Sponsoren­verhandlungen, Fördermittel­verwaltung'],['IT','Python, MATLAB, Excel, Microsoft Office']];
+document.getElementById('skills').innerHTML=skills.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
+const cases=[
+ ['Die Lackierung verursachte fast die Hälfte des Werksausschusses, und zwei Programme drei Viertel davon','IAC, Tier-1-Zulieferer für Fahrzeuginnenausstattung · Green-Belt-Projekt · DMAIC','Pareto','Ausschussdaten, Prozesslandkarte, Ursachen, Maßnahmenvorschläge'],
+ ['Warum reißt ein Dorn aus 4340-Stahl plötzlich nach etwa 30 Schmiedesequenzen?','FRISA Aerospace · Schadensanalyse und TPM','~30','Sequenzen bis zum Bruch, drei Ursachenfaktoren'],
+ ['Die Schwachstellen eines 1,7 m langen HVAC-Gebläseantriebs finden, bevor er im Einsatz versagt','DAIKIN · Auslegung von Maschinenelementen','2,4×','Abstand zur ersten kritischen Drehzahl'],
+ ['Farbe und Additiv änderten die Festigkeit der gedruckten Teile nicht, und genau das war die Antwort','ANMARK3D · Versuchsplanung in Minitab','30','PLA-Proben, vollfaktoriell'],
+ ['Von 15 Minuten Suche nach jedem Werkzeug auf unter 3 Minuten','VantTEC-Labor · Lean Six Sigma Green Belt · 5S','~80 %','weniger Suchzeit'],
+ ['Messdaten aus dem Qualitätslabor rechtzeitig zum Werker bringen','DMG MORI und Rosswag · TH Brandenburg · laufend','17','Wochen, Projektleitung']];
+const urls=['XySt5cjNWRfzZPaeLJd7za','Veh1ccdA9VTuQ9Y86cubHe','SXPcWrcyiLMwkdrpp8B44M','XbQ1c4mHQETVyZ3BFDstyV','DsaPDX9GYJxXqayNwqUqgX','KShETyPxgtJZJBQqRx9D23'];
+document.getElementById('idx').innerHTML=cases.map((c,i)=>`<li><span class="n">${i+1}</span><a href="#c${i+1}"><span class="t">${c[0]}<span class="w">${c[1]}</span></span></a><span class="f"><span class="num">${c[2]}</span><small>${c[3]}</small></span></li>`).join('');
+const certs=[['05/2026','<b>Lean Six Sigma Green Belt</b> (50 h), International Lean Six Sigma'],['11/2025','Lean Six Sigma Yellow Belt (20 h), International Lean Six Sigma'],['04/2025','Lean Six Sigma White Belt (4 h) und Lean Leader, International Lean Six Sigma'],['2026','Common Purpose, U21 Global Citizens: interkulturelle Kompetenz und Führung'],['06/2025','Map the System, University of Oxford, Saïd Business School: Systemdenken'],['05/2025','Conscious Leadership, Tecnológico de Monterrey'],['10–12/2024','Welding Inspection Specialist, AWS B5.2 (40 h)'],['06/2024','Diplom in Solarenergie, Isolenum Innovación Sustentable']];
+document.getElementById('certs').innerHTML=certs.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
+}
+</script>
+</body>
+</html>
