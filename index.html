@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joshua G. Mart&iacute;nez Zamora &middot; Engineering Portfolio</title>
+<meta name="claude:search" content="Cover, profile and closing pages of an engineering portfolio for German internship applications: a cover with photo and name, a profile page with education, skills and languages, an index of six industry case studies, and a closing page with certifications and contact details.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5a636b,#9aa8ae);--rule:light-dark(#dfe3e6,#26343a);--teal:light-dark(#0b5d63,#4fb3b9);--tealbg:light-dark(#e6f0f0,#12262a);--red:light-dark(#c8372d,#ef6a5f);--panel:light-dark(#f5f7f8,#131d20)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact} svg text{font-family:Inter,system-ui,sans-serif} @media print{svg text{font-size:16px}} @page{size:A4;margin:12mm} @media print{html{zoom:.9} .case{break-before:page} .panel,figure,.idx li,.steps>div,svg{break-inside:avoid} .band,.route,.sheet{padding-top:18px!important;padding-bottom:18px!important} .fr .sheet{break-after:auto!important;border:0} .fr .idx-sheet,.fr .close-sheet{break-before:page} .cover .wrap{min-height:auto}}
+.fr{
+
+
+
+
+
+
+
+.sheet{padding:clamp(28px,4vw,56px) max(5vw,16px);border-bottom:1px solid var(--rule)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num,.name{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.mute{color:var(--mute)}
+
+.cover{background:var(--tealbg)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;min-height:min(78vh,760px)}
+.name{font-size:clamp(40px,6vw,76px);line-height:1.02;margin:14px 0 10px;font-weight:700}
+.role{font-size:clamp(18px,2vw,22px);margin:0 0 22px;max-width:40ch}
+.cover img{width:100%;max-width:380px;aspect-ratio:3/4;object-fit:cover;border-radius:6px;justify-self:end;background:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:8px}
+.facts div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule)}
+.facts .num{font-size:clamp(26px,3vw,36px);line-height:1;display:block}
+.facts small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 18px;margin:8px 0 0;font-size:14px}
+.spec dt,.spec dd{margin:0;padding:9px 0;border-bottom:1px solid var(--rule)}
+.spec dt{color:var(--mute);font-variant-numeric:tabular-nums}
+.spec dd b{font-weight:600}
+.lang{display:flex;gap:28px;margin-top:10px;flex-wrap:wrap}
+.lang div{border-left:4px solid var(--teal);padding-left:10px}
+.lang .num{font-size:26px;display:block;line-height:1.1}
+.lang small{font-size:13px;color:var(--mute)}
+
+.idx{list-style:none;margin:10px 0 0;padding:0;border-top:2px solid var(--ink)}
+.idx li{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,210px);gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule)}
+.idx .n{font-family:"Libre Caslon Text",Georgia,serif;font-size:30px;color:var(--teal);line-height:1}
+.idx .t{font-weight:600;font-size:17px;line-height:1.35}
+.idx .w{display:block;font-size:13px;color:var(--mute);margin-top:4px;font-weight:400}
+.idx .f .num{font-size:24px;display:block;line-height:1.1}
+.idx .f small{font-size:13px;color:var(--mute)}
+.idx a{color:inherit;text-decoration:none}
+.idx a:hover .t{color:var(--teal)}
+
+.contact{background:var(--panel);border-left:4px solid var(--teal);padding:18px 22px;margin-top:8px}
+.contact a{color:var(--teal)}
+footer{font-size:13px;color:var(--mute)}
+@media screen and (max-width:760px){.cover .wrap,.cols{grid-template-columns:minmax(0,1fr)}.cover img{justify-self:start;max-width:260px}.idx li{grid-template-columns:40px minmax(0,1fr)}.idx .f{grid-column:2}.facts{grid-template-columns:minmax(0,1fr)}}
+@media print{.sheet{break-after:page;border:0}.cover .wrap{min-height:auto}}
+
+}
+#c1{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:4%;right:4%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.hot .dot{border-color:#c8372d}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.df{display:block;font-size:13px;color:#c8372d;line-height:1.3;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.r{border-color:#c8372d}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:8px 12px;align-items:center;margin-top:14px;font-size:14px}
+.bars .b{height:18px;background:var(--rule);border-radius:2px;overflow:hidden}
+.bars .b span{display:block;height:100%;background:var(--teal)}
+.bars .b span.r{background:#c8372d}
+.bars .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end;height:220px;margin-top:18px;border-bottom:1px solid var(--ink)}
+.months div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.months span{display:block;background:#c8372d;border-radius:2px 2px 0 0}
+.months b{font-size:14px;font-variant-numeric:tabular-nums;margin-bottom:6px;white-space:nowrap}
+.mlab{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;text-align:center;font-size:13px;color:var(--mute);margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.steps.prop{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps,.steps.prop{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.df{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;max-height:1000px;object-fit:contain;display:block;background:#fff;border:1px solid var(--rule);border-radius:4px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:70ch}
+@media print{.shots img{max-height:860px}}
+
+}
+#c2{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:4.5%;right:4.5%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.mine .dot{background:var(--teal)}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.df{display:block;font-size:13px;color:var(--mute);line-height:1.3;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.f{background:var(--teal)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 16px;margin-top:14px;font-size:14px}
+.spec dt,.spec dd{margin:0;padding:8px 0;border-bottom:1px solid var(--rule)}
+.spec dt{color:var(--mute)}
+.spec dd{font-variant-numeric:tabular-nums}
+.spec dd.r{color:#c8372d;font-weight:600}
+.force{margin-top:18px}
+.force svg{width:100%;height:auto;display:block}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.steps.prop{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps,.steps.prop{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.df{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+#c3{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:5%;right:5%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.hot .dot{border-color:#c8372d}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.df{display:block;font-size:13px;color:#c8372d;line-height:1.3;margin-top:4px}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.r{border-color:#c8372d}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.checks{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.checks th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 8px 6px 0;border-bottom:1px solid var(--ink)}
+.checks td{padding:8px 8px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.checks td.v{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--teal);font-weight:600}
+.bad{color:#c8372d;font-weight:600}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:8px 12px;align-items:center;margin-top:14px;font-size:14px}
+.bars .b{height:18px;background:var(--rule);border-radius:2px;overflow:hidden}
+.bars .b span{display:block;height:100%;background:var(--teal)}
+.bars .b span.r{background:#c8372d}
+.bars .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.steps.prop{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps,.steps.prop{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 3;margin:0;width:34px;height:34px;z-index:1}.df,.sub{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+#c4{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:7%;right:7%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.chart svg{width:100%;height:auto;display:block;margin-top:14px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.sub{margin-top:0}}
+
+}
+#c5{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:7%;right:7%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.wk{display:block;font-size:12px;color:var(--teal);font-weight:600;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:end;height:230px;margin-top:18px;border-bottom:1px solid var(--ink)}
+.ba div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.ba span{display:block;border-radius:2px 2px 0 0}
+.ba b{font-family:"Libre Caslon Text",Georgia,serif;font-size:28px;margin-bottom:6px;white-space:nowrap}
+.blab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;text-align:center;font-size:13px;color:var(--mute);margin-top:6px}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 14px;align-items:start;margin-top:14px;font-size:14px}
+.bars b{font-weight:600}
+.bars span{color:var(--mute);font-size:13px;line-height:1.4}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.ctrl{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.ctrl th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 10px 6px 0;border-bottom:1px solid var(--ink)}
+.ctrl td{padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.ctrl td:first-child{color:var(--teal);font-weight:600;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 3;margin:0;width:34px;height:34px;z-index:1}.sub,.wk{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+#c6{
+
+
+
+
+
+
+
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.num{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:6px 0 14px;text-wrap:balance;max-width:22ch}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:17px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--teal);background:var(--tealbg);padding:4px 10px;border-radius:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.figs .num{font-size:clamp(28px,3.4vw,40px);line-height:1;display:block;white-space:nowrap}
+.figs small{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+.route{background:var(--tealbg);padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.route h3{color:var(--teal)}
+.line{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:7%;right:7%;top:15px;height:6px;border-radius:3px;background:var(--teal)}
+.line li{position:relative;text-align:center;padding:0 2px}
+.dot{display:block;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:5px solid var(--teal);position:relative}
+.line li.mine .dot{background:var(--teal)}
+.line li.hot .dot{border-color:#c8372d}
+.st{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.sub{display:block;font-size:12px;color:var(--mute);line-height:1.3;margin-top:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:3px solid var(--teal);vertical-align:-1px;margin-right:6px}
+.key i.f{background:var(--teal)}
+.key i.r{border-color:#c8372d}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:14px}
+.tl svg{width:100%;height:auto;display:block;margin-top:14px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:8px}
+.steps div{border-top:1px solid var(--rule);padding-top:12px}
+.steps b{color:var(--teal);font-weight:600}
+.team{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.team th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;padding:6px 10px 6px 0;border-bottom:1px solid var(--ink)}
+.team td{padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.team tr.me td{font-weight:600}
+.team tr.me td:first-child{color:var(--teal)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.tools li{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:4px 10px}
+.scope{background:var(--panel);border-left:4px solid var(--teal);padding:16px 20px;margin-top:8px}
+.scope p:last-child{margin:0}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+@media screen and (max-width:900px){.line{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:22px}.line::before{display:none}}
+@media screen and (max-width:720px){.head,.cols,.steps{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.line{grid-template-columns:minmax(0,1fr);row-gap:0}.line li{display:grid;grid-template-columns:44px minmax(0,1fr);text-align:left;padding:0 0 14px;column-gap:10px}.line li::after{content:"";position:absolute;left:16px;top:30px;bottom:-4px;width:5px;background:var(--teal)}.line li:last-child::after{display:none}.dot{grid-row:span 2;margin:0;width:34px;height:34px;z-index:1}.sub{margin-top:0}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:240px;object-fit:contain;display:block;background:var(--panel);border:1px solid var(--rule);border-radius:4px}
+.shots.one img{height:auto;max-height:460px}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35;max-width:60ch}
+
+}
+</style>
+<meta name="description" content="Engineering portfolio of Joshua G. Martínez Zamora, mechanical engineering student (Tecnológico de Monterrey and TH Brandenburg).">
+<style>.topnav{position:sticky;top:0;z-index:10;display:flex;justify-content:flex-end;gap:16px;align-items:center;padding:8px max(5vw,16px);background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid #dfe3e6;font:600 14px/1.4 Inter,system-ui,sans-serif}.topnav a{color:#0b5d63;text-decoration:none}.topnav a.on{color:#14161a;text-decoration:underline}.topnav .sp{flex:1;color:#5a636b;font-weight:500}.case{scroll-margin-top:44px}@media print{.topnav{display:none}}</style>
+</head>
+<body>
+<nav class="topnav"><span class="sp">Joshua G. Martínez Zamora</span><a class="on" href="./" hreflang="en">EN</a><a href="de/" hreflang="de">DE</a><a href="Joshua_Martinez_Portfolio_EN.pdf" download>Download PDF</a></nav>
+<div class="fr">
+
+<section class="sheet cover">
+ <div class="wrap">
+  <div>
+   <span class="tag">Engineering portfolio · 2026</span>
+   <div class="name">Joshua G. Martínez Zamora</div>
+   <p class="role">Mechanical engineering student in product development, manufacturing processes and quality. Dual degree, Tecnológico de Monterrey and TH Brandenburg.</p>
+   <p class="mute">Six industry projects, from scrap analysis on an automotive paint line to failure analysis of an aerospace forging tool. Looking for an internship and/or thesis in Germany.</p>
+   <div class="facts" id="facts"></div>
+  </div>
+  <img src="img/joshua.jpg" alt="Portrait of Joshua G. Martínez Zamora">
+ </div>
+</section>
+
+<section class="sheet">
+ <div class="wrap">
+  <h2>Profile</h2>
+  <p>I study mechanical engineering at Tecnológico de Monterrey, graduating in 2027, and I am in Germany for the dual-degree year at TH Brandenburg. My work so far sits where design meets the shop floor: checking machine elements, analysing why parts fail, and using Lean Six Sigma to find where a process loses quality and time. I also ran the budget of a student autonomous-vehicles team for almost two years.</p>
+  <div class="cols" style="margin-top:22px">
+   <div class="panel">
+    <h3>Education</h3>
+    <dl class="spec">
+     <dt>09/2026 – 08/2027</dt><dd><b>TH Brandenburg</b>, Mechanical Engineering, DHIK dual-degree programme</dd>
+     <dt>2021 – 2027</dt><dd><b>Tecnológico de Monterrey</b>, B.Sc. Mechanical Engineering</dd>
+     <dt>08/2020 – 05/2023</dt><dd><b>International Baccalaureate Diploma</b>, Tecnológico de Monterrey high school: Business and Management (HL), Mathematics and Physics (SL), Extended Essay in physics on nuclear fission and fusion</dd>
+     <dt>06/2022 – 07/2022</dt><dd><b>Introduction to Engineering Programme</b> in Germany, with plant visits at Porsche, BMW, Mercedes-Benz and Volkswagen</dd>
+    </dl>
+    <h3 style="margin-top:22px">Languages</h3>
+    <div class="lang"><div><span class="num">Native</span><small>Spanish</small></div><div><span class="num">C1</span><small>English</small></div><div><span class="num">B1</span><small>German</small></div></div>
+   </div>
+   <div class="panel">
+    <h3>Skills</h3>
+    <dl class="spec" id="skills"></dl>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet idx-sheet">
+ <div class="wrap">
+  <h2>Six cases</h2>
+  <p class="mute">Each case reads like an A3 sheet: the problem, the data, what I did, what we found and what I learned. Company data is shown rounded or aggregated.</p>
+  <ol class="idx" id="idx"></ol>
+ </div>
+</section>
+
+</div>
+<div class="case" id="c1">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Case study · IAC, Tier-1 automotive interiors · 2026</span>
+   <h1>Paint drove almost half of the plant's scrap, and two programs drove three quarters of that</h1>
+   <p class="lede">Real plant experience on a real quality problem: I mapped the painting process of a Tier-1 interior supplier and analysed its scrap data to show where the money was lost and which causes to attack first.</p>
+  </div>
+  <div class="figs" id="c1-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>The painting route I mapped, with the defect families that start at each step</h3>
+  <ol class="line" id="c1-line"></ol>
+  <div class="key"><span><i></i>Process step</span><span><i class="r"></i>Step where a major defect family starts</span><span>Simplified from my SIPOC / swim-lane map of the paint area</span></div>
+ </div>
+</section>
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Four defect families explain 61% of paint-related scrap</h2>
+   <p>Cost of paint-related defect codes, April 2026, USD.</p>
+   <div class="bars" id="c1-pareto"></div>
+   <p class="note">Contamination combines two contamination codes. Data from the plant's monthly scrap report.</p>
+  </div>
+  <div class="panel">
+   <h2>Two programs carry 75% of the paint scrap</h2>
+   <p>Paint scrap by vehicle program, January to April 2026, USD.</p>
+   <div class="bars" id="c1-programs"></div>
+   <p class="note">Programs anonymised. A door-panel program and an instrument-panel program lead.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>A steady baseline of about 20k USD a month</h2>
+   <p>Monthly paint scrap, 2026, USD.</p>
+   <div class="months" id="c1-months"></div>
+   <div class="mlab" id="c1-mlab"></div>
+  </div>
+  <div class="panel">
+   <h2>What I did</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Define.</b> Mapped the full painting process as a SIPOC with swim lanes: suppliers, inputs, the eleven process steps, outputs and customers from Tier 1 to the OEM.</div>
+    <div><b>Measure.</b> Worked with the plant's scrap reporting (tens of thousands of scrap records per year) to quantify paint scrap per month, per program and per defect code.</div>
+    <div><b>Analyse.</b> Built Pareto views to separate the vital few causes from the many small ones and linked each defect family back to the process step where it starts. The cleaning area stood out as the main source of defects and waste.</div>
+    <div><b>Improve (proposed).</b> Recommended a set of countermeasures for the cleaning area, starting with standardised cleaning (below).</div>
+   </div>
+   <ul class="tools"><li>DMAIC</li><li>SIPOC</li><li>Swim-lane mapping</li><li>Pareto analysis</li><li>Excel pivot tables</li><li>Lean Six Sigma Green Belt</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>My proposal: fix the cleaning area first, starting with a standard</h2>
+   <p>The analysis pointed to cleaning as the step where most defects and waste begin. I proposed four countermeasures, in this order of priority.</p>
+   <div class="steps prop">
+    <div><b>1 · Standardise cleaning.</b> Define exactly how each part must be cleaned, supported by digital work instructions at the station. Lowest cost, fastest effect, and the base for everything else.</div>
+    <div><b>2 · Isolated cleaning booth.</b> Enclose the cleaning area so dust and particles from the rest of the plant cannot reach parts before painting.</div>
+    <div><b>3 · New booth ventilation.</b> Remodel the paint booths' ventilation to control airflow and temperature, reducing contamination and finish defects.</div>
+    <div><b>4 · Automated visual inspection (optional).</b> Add vision technology at the quality gate to catch defects consistently and feed data back to the process.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>What I learned</h2>
+  <div class="steps">
+   <div><b>Scrap is concentrated.</b> Two programs and four defect families account for most of the cost, so focus beats a plant-wide campaign.</div>
+   <div><b>Not all paint scrap is a paint problem.</b> Dents, scratches and dropped parts come from handling, not from the spray booth.</div>
+   <div><b>The map comes before the data.</b> Without the process map, defect codes are only labels; with it, each one points to a step and an owner.</div>
+  </div>
+  <div class="scope">
+   <p><b>Scope.</b> My part in this project ended when I moved to Germany for my dual-degree semester, so this page shows my analysis, my proposals and what I learned, not a final result. Figures are aggregated and anonymised; no confidential part data is shown.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>The full SIPOC map I drew</h2>
+   <p>Suppliers, inputs, process, outputs and customers of the paint area, from loading the parts to the OEM. Drawn in Lucidchart; labels in Spanish.</p>
+   <div class="shots">
+    <figure><img src="img/iac-sipoc.png" alt="SIPOC map of the paint process: plant areas as suppliers and customers, inputs such as paint, alcohol and racks, and the process steps from loading, cleaning, flaming, painting and oven to inspection, packing and delivery to Tier 1 and the OEM."><figcaption>Lettered arrows (P, R, A, B, C) link each area that receives an output back to where it supplies the process again.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Portfolio case 1 of 6</div></footer>
+
+<script>
+{
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const k=n=>'$'+(n/1000).toFixed(1)+'k';
+const months=[['Jan',19540],['Feb',24626],['Mar',19207],['Apr',16366]];
+const plant=[[44365,3034488],[46403,3067204],[45678,3743708],[37435,3405099]];
+const paintTot=months.reduce((a,m)=>a+m[1],0);
+const plantTot=plant.reduce((a,p)=>a+p[0],0);
+const programs=[['Program A · door panels',35290],['Program B · instrument panel',24620],['Program C · console',8535],['Program D · console',6435],['Other programs',4859]];
+const top2=(programs[0][1]+programs[1][1])/paintTot;
+const pareto=[['Contamination',4321],['Dents',2490],['Excess paint',2182],['Spray bursts',1728],['Lumps in paint',1465],['Scratches',1229],['Parts dropped in booth',1062],['Water spots',760],['Missing paint',713],['Other paint defects',1625]];
+const parTot=pareto.reduce((a,p)=>a+p[1],0);
+const top4=pareto.slice(0,4).reduce((a,p)=>a+p[1],0)/parTot;
+const rate=p=>(p[0]/p[1]*100).toFixed(2)+'%';
+const figs=[[k(paintTot/4),'average paint scrap per month, Jan to Apr 2026'],[Math.round(paintTot/plantTot*100)+'%','of all plant scrap came from painted parts'],[Math.round(top2*100)+'%','of paint scrap in just two vehicle programs'],[rate(plant[0])+' → '+rate(plant[3]),'plant scrap as a share of sales, Jan to Apr']];
+document.getElementById('c1-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Load','Dents'],['Clean 1','Contamination'],['Flame',''],['Clean 2','Contamination, water spots'],['Flash',''],['Paint A','Excess, lumps, bursts'],['Paint B','Missing paint'],['Oven',''],['Unload','Scratches, drops'],['Visual inspection',''],['Label, bag, pack','']];
+document.getElementById('c1-line').innerHTML=steps.map(s=>`<li class="${s[1]?'hot':''}"><span class="dot"></span><span class="st">${s[0]}</span>${s[1]?`<span class="df">${s[1]}</span>`:''}</li>`).join('');
+const bars=(id,rows,tot,hot)=>{const max=Math.max(...rows.map(r=>r[1]));document.getElementById(id).innerHTML=rows.map((r,i)=>`<span>${r[0]}</span><span class="b"><span class="${i<hot?'r':''}" style="width:${r[1]/max*100}%"></span></span><span class="v">${usd(r[1])} · ${Math.round(r[1]/tot*100)}%</span>`).join('')};
+bars('c1-pareto',pareto,parTot,4);
+bars('c1-programs',programs,paintTot,2);
+const mx=Math.max(...months.map(m=>m[1]));
+document.getElementById('c1-months').innerHTML=months.map(m=>`<div><b>${k(m[1])}</b><span style="height:${m[1]/mx*80}%"></span></div>`).join('');
+document.getElementById('c1-mlab').innerHTML=months.map(m=>`<span>${m[0]}</span>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c2">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Case study · FRISA Aerospace, industry challenge at Tec de Monterrey · 2026</span>
+   <h1>Why does a 4340 steel mandrel crack suddenly after about 30 forging sequences?</h1>
+   <p class="lede">A five-person failure analysis for a real forging plant. FRISA rolls Inconel turbine rings for jet engines on a steel mandrel, and the mandrels were cracking without warning. We received a fractured mandrel section, gathered the process conditions from the plant and ran the analysis from inspection and published case studies to a root cause and a maintenance proposal.</p>
+  </div>
+  <div class="figs" id="c2-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>Our failure-analysis route, with the steps I worked on filled in</h3>
+  <ol class="line" id="c2-line"></ol>
+  <div class="key"><span><i class="f"></i>Step I worked on</span><span><i></i>Step led by teammates</span><span>From our team Gantt</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>What the mandrel goes through, piece after piece</h2>
+   <p>Operating conditions we requested from the plant and confirmed in a call with their engineers. Values are rounded and approximate.</p>
+   <dl class="spec" id="c2-spec"></dl>
+   <p class="note">A hot ring at about 1,000 °C, very high radial load and a water spray between pieces: a mechanical and thermal cycle repeated roughly once a minute.</p>
+  </div>
+  <div class="panel">
+   <h2>The load peaks at about 640 tonnes-force</h2>
+   <p>Radial rolling force over one representative ring, as recorded by the plant. Shape redrawn from the plant's chart; values approximate.</p>
+   <div class="force" id="c2-force"></div>
+   <p class="note">The load ramps up in the first seconds, stays high through most of the rolling and drops at the end, once per ring.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Cutting the sample in the right place</h2>
+   <p>A fractured section can only be cut once, so we planned the cuts before touching the saw. Our first plan took small coupons near the centre of the mandrel; we dropped it and instead took coupons of 15 × 7 mm through the crack paths, near the marked fracture origin, so metallography, hardness, EDS and SEM would all look at the same material where the failure started.</p>
+   <ul class="tools"><li>Fracture origin marked</li><li>Cross-sections through secondary cracks</li><li>Hardness profile</li><li>Optical metallography</li><li>SEM fractography</li><li>EDS chemistry</li></ul>
+  </div>
+  <div class="panel">
+   <h2>What I did</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Gather the facts.</b> Helped build the list of questions for the plant (drawings, load and temperature, material certificate, heat treatment, life in sequences) and organised the answers as the baseline for the analysis.</div>
+    <div><b>Inspect.</b> Did the visual inspection and photo record of the fractured section, then hardness testing and optical metallography with teammates.</div>
+    <div><b>Research.</b> Searched published failure analyses of 4340 ring-rolling mandrels and compared them with our case, which showed what FRISA shares with other forges and what is specific to its mandrels.</div>
+    <div><b>Plan.</b> Took part in planning the project in a two-week Gantt with owners for each step, following the standard failure-analysis sequence.</div>
+    <div><b>Prevent.</b> Co-designed the maintenance model based on TPM, so the plant can act before the next mandrel cracks instead of after.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>What the evidence showed</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Fracture surface.</b> Fatigue under rotating bending. Cracks started at the outer surface where the mandrel head meets the body, with ratchet marks from several origins, a smooth propagation zone and a final sudden overload with a shear lip. On the second mandrel the crack ran at about 45°, a sign of bending combined with torsion.</div>
+    <div><b>Metallography.</b> Tempered martensite as expected, but with cracks at the edges, more martensite near the surface than towards the centre, and embedded carbides that point to incomplete austenitisation in the original heat treatment.</div>
+    <div><b>SEM.</b> A flat origin zone without visible plastic deformation, ductile dimples over most of the surface, and non-metallic inclusions and porosity in the steel.</div>
+    <div><b>FEA (teammates).</b> A linear static model of the mandrel assembly confirmed that the mandrel works as a beam in bending between its supports, and that worn sleeves and adapters change those supports. It was used to read where the stress goes, not to predict a number.</div>
+   </div>
+  </div>
+  <div class="panel">
+   <h2>Hardness falls by about 7 HRC towards the centre</h2>
+   <p>Ten indentations about 0.5 cm apart, from the edge of the section towards the centre. Values approximate.</p>
+   <div class="force" id="c2-hrc"></div>
+   <p class="note">The gradient matches the metallography: the quench hardened the surface more than the core, so the core is the weakest part of the section, which is where the final fracture sits.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>From our lab work</h2>
+   <p>Photos and micrographs from our final report. Annotations on the fracture photos are in Spanish, as submitted.</p>
+   <div class="shots">
+  <figure><img src="img/frisa-mandrel1.jpg" alt="Mandrel 1 fracture surface, annotated by stage: origin at the edge, ratchet marks, propagation zone and final fracture."><figcaption>Mandrel 1 fracture surface, annotated by stage: origin at the edge, ratchet marks, propagation zone and final fracture.</figcaption></figure>
+  <figure><img src="img/frisa-mandrel2.jpg" alt="Mandrel 2: a diagonal crack at about 45°, the sign of bending combined with torsion."><figcaption>Mandrel 2: a diagonal crack at about 45°, the sign of bending combined with torsion.</figcaption></figure>
+  <figure><img src="img/frisa-hardness.jpg" alt="The section we cut for the hardness profile, with the indentation line marked from edge to centre."><figcaption>The section we cut for the hardness profile, with the indentation line marked from edge to centre.</figcaption></figure>
+  <figure><img src="img/frisa-crack.jpg" alt="Optical micrograph of a crack growing in from the edge through the tempered martensite."><figcaption>Optical micrograph of a crack growing in from the edge through the tempered martensite.</figcaption></figure>
+  <figure><img src="img/frisa-sem.jpg" alt="SEM at the fracture origin, 100×: dimples, inclusions and porosity in the steel."><figcaption>SEM at the fracture origin, 100×: dimples, inclusions and porosity in the steel.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Root cause: three factors that add up</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b><span style="color:#c8372d">1</span> Material quality.</b> Carbides, porosity and inclusions plus a surface-to-core gradient act as internal stress raisers from the first sequence.</div>
+    <div><b><span style="color:#c8372d">2</span> Geometry.</b> The head-to-body transition concentrates the bending stress, and it is where every crack started.</div>
+    <div><b><span style="color:#c8372d">3</span> Cyclic load.</b> Rotating bending under up to about 640 tf grows the crack each revolution, while the hot ring and water spray add a thermal cycle on top.</div>
+   </div>
+   <p class="note">With no periodic crack inspection, the crack grows unseen until the remaining section can no longer carry the load, which is why the plant sees a sudden failure.</p>
+  </div>
+  <div class="panel">
+   <h2>Comparing with published cases</h2>
+   <p>Two university failure analyses of 4340 ring-rolling mandrels, done with US forges, that I used as references.</p>
+   <dl class="spec" id="c2-lit"></dl>
+   <p class="note">Sources: Costalupes (2012) with Schlosser Forge; Venz and Vasilyev (2023) with Carlton Forge Works, both Cal Poly senior projects.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>From analysis to prevention: a TPM model for the mandrels</h2>
+   <p>A failure analysis only pays off if it changes how the tool is run. Our maintenance proposal used the TPM pillars the course is built on.</p>
+   <div class="steps prop">
+    <div><b>Planned maintenance.</b> Retire each mandrel at about 25 sequences, before the ~30 at which they fail, and check it with dye penetrant or ultrasound before that limit so early cracks are caught.</div>
+    <div><b>Autonomous maintenance.</b> Simple checks by operators between sequences for surface cracks and sleeve wear, and turning the mandrel 180° after a set number of sequences to spread the damage.</div>
+    <div><b>Quality maintenance.</b> Control austenitising and quench-bath temperature, buy cleaner 4340 with incoming checks of each lot, and evaluate austempering for a tougher bainitic structure, as the reference studies proposed.</div>
+    <div><b>Focused improvement and tracking.</b> Preheat the mandrel and tune the water spray to cut thermal gradients, and log every mandrel's sequences, inspections and failures to follow OEE.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>What I learned</h2>
+  <div class="steps" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+   <div><b>Ask before you cut.</b> The questions to the plant (load, temperature, cycle, heat treatment) shaped every test we ran afterwards.</div>
+   <div><b>The fracture surface tells the story.</b> Reading origin, beach marks, chevrons and ductile or brittle zones is the first and cheapest evidence there is.</div>
+   <div><b>Compare before you conclude.</b> Published cases confirmed the mechanism and also showed what was unique to our mandrels: the material defects.</div>
+   <div><b>Analysis is half the job.</b> A root cause becomes useful only when it turns into a maintenance plan the plant can run.</div>
+  </div>
+  <div class="scope">
+   <p><b>Scope.</b> A one-semester team challenge with five students, set by FRISA Aerospace and supervised by the course professor. Process data comes from the plant and is rounded and shown only at the level needed to explain the case; no drawings or proprietary data are shown. The FEA was run by teammates.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Portfolio case 2 of 6</div></footer>
+
+<script>
+{
+const figs=[['~640 tf','peak radial force on the mandrel while rolling one ring'],['~30','forging sequences before a mandrel fails'],['~1,000 °C','ring temperature while rolling, cooling slightly towards the end'],['~1 min','in contact per piece, water-sprayed between pieces']];
+document.getElementById('c2-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Plant data','questions, drawings, certificates',1],['Literature','similar published cases',1],['Visual inspection','photos, fracture origin',1],['Dimensional','',0],['Sampling plan','where to cut',0],['Hardness','vs 350–400 HB',1],['Metallography','microstructure',1],['SEM / EDS','fracture, chemistry',0],['Fault tree / RCA','',0],['CAE','load model',0],['TPM model','prevention',1]];
+document.getElementById('c2-line').innerHTML=steps.map(s=>`<li class="${s[2]?'mine':''}"><span class="dot"></span><span class="st">${s[0]}</span>${s[1]?`<span class="df">${s[1]}</span>`:''}</li>`).join('');
+const spec=[['Mandrel','Ø ~195 mm, ~1.4 m long',0],['Material','AISI 4340 steel',0],['Heat treatment','Quenched and tempered, 350–400 HB',0],['Surface finish','Ra 3.2 µm',0],['Ring rolled','Inconel 718 Plus, ~0.5 m tall',0],['Ring growth','ID ~210 → ~240 mm',0],['Ring temperature','~1,050 → ~980 °C',1],['Peak radial force','~640 tf',1],['Cooling','Water spray between pieces',1],['Failure mode reported','Sudden crack',1]];
+document.getElementById('c2-spec').innerHTML=spec.map(s=>`<dt>${s[0]}</dt><dd class="${s[2]?'r':''}">${s[1]}</dd>`).join('');
+// approximate shape of the plant's radial-force curve (tf), 17 samples
+const f=[26,42,37,72,69,59,79,65,69,76,63,74,71,64,69,56,18];
+const W=560,H=220,pl=40,pb=26,pt=10,pr=10,max=90;
+const x=i=>pl+i*(W-pl-pr)/(f.length-1), y=v=>pt+(H-pt-pb)*(1-v/max);
+const pts=f.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+const grid=[0,20,40,60,80].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/>`).join('');
+const pk=6;
+document.getElementById('c2-force').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Radial force over one ring, peaking at about 640 tonnes-force">${grid}<polyline points="${pts}" fill="none" stroke="#c8372d" stroke-width="3" stroke-linejoin="round"/><circle cx="${x(pk)}" cy="${y(f[pk])}" r="5" fill="#c8372d"/><text x="${x(pk)+10}" y="${y(f[pk])-6}" font-size="13" font-weight="600" fill="var(--ink)">≈ 640 tf</text><text x="${(W+pl)/2}" y="${H-4}" text-anchor="middle" font-size="12" fill="var(--mute)">time through one ring →</text></svg>`;
+const h=[43.4,42.9,41.6,40.5,40.0,38.5,38.4,37.9,37.8,36.3];
+const HW=560,HH=220,hl=40,hb=26,ht=14,hr=14,lo=34,hi=45;
+const hx=i=>hl+i*(HW-hl-hr)/(h.length-1), hy=v=>ht+(HH-ht-hb)*(1-(v-lo)/(hi-lo));
+const hg=[36,40,44].map(v=>`<line x1="${hl}" x2="${HW-hr}" y1="${hy(v)}" y2="${hy(v)}" stroke="var(--rule)"/><text x="${hl-6}" y="${hy(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`).join('');
+const hp=h.map((v,i)=>`<circle cx="${hx(i).toFixed(1)}" cy="${hy(v).toFixed(1)}" r="5" fill="var(--teal)"/>`).join('');
+document.getElementById('c2-hrc').innerHTML=`<svg viewBox="0 0 ${HW} ${HH}" role="img" aria-label="Hardness falling from about 43 HRC at the edge to about 36 HRC near the centre">${hg}<polyline points="${h.map((v,i)=>hx(i).toFixed(1)+','+hy(v).toFixed(1)).join(' ')}" fill="none" stroke="var(--teal)" stroke-width="3"/>${hp}<text x="${hx(0)+8}" y="${hy(h[0])-8}" font-size="13" font-weight="600" fill="var(--ink)">≈ 43 HRC at the edge</text><text x="${hx(9)-4}" y="${hy(h[9])+22}" text-anchor="end" font-size="13" font-weight="600" fill="var(--ink)">≈ 36 HRC near the centre</text><text x="${(HW+hl)/2}" y="${HH-4}" text-anchor="middle" font-size="12" fill="var(--mute)">edge → centre, about 4.5 cm →</text></svg>`;
+const lit=[['Same material','4340, quenched and tempered, in all three cases',0],['Hardness target','38–42 / 35–40 / ~36–42 HRC',0],['Life','~30 sequences at Carlton and at FRISA',0],['Mechanism','Fatigue from the outer surface in all three',0],['Hardness gradient','6–8 HRC from surface to core in all three',0],['Only at FRISA','~45° crack path: bending plus torsion',1],['Only at FRISA','Carbides, porosity and inclusions in the steel',1]];
+document.getElementById('c2-lit').innerHTML=lit.map(s=>`<dt>${s[0]}</dt><dd class="${s[2]?'r':''}">${s[1]}</dd>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c3">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Case study · DAIKIN industry challenge, Machine Element Design at Tec de Monterrey · 2026</span>
+   <h1>Finding the weak links in a 1.7 m HVAC blower drive before it fails in the field</h1>
+   <p class="lede">A design review of a real commercial HVAC drive train: a 3/4 HP motor turning four blowers on one long hollow shaft through a flexible jaw coupling. Working in a student team, I did the hand calculations for every element against static, fatigue and vibration criteria, the design changes and the proposal to DAIKIN; the team also built the full assembly as a finite-element model.</p>
+  </div>
+  <div class="figs" id="c3-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>The drive train I analysed, from motor to last blower, with the critical elements marked</h3>
+  <ol class="line" id="c3-line"></ol>
+  <div class="key"><span><i></i>Element checked, within limits</span><span><i class="r"></i>Element found critical</span><span>Simplified from the assembly drawing and my free-body diagram</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Design checks, element by element</h2>
+   <p>Hand calculations at the worst case: maximum torque at the lowest speed, 500 rpm.</p>
+   <table class="checks" id="c3-checks"></table>
+   <p class="note">Shaft material AISI 1020 (Sy 350 MPa, Se 210 MPa). Fatigue checked with Goodman, Soderberg, Gerber and ASME-elliptic criteria.</p>
+  </div>
+  <div class="panel">
+   <h2>A 20 µm burr can cost a third of the bolt preload</h2>
+   <p>Coupling fastener, 5/16-18 UNC, preload retained after the joint settles by a flattened burr.</p>
+   <div class="bars" id="c3-preload"></div>
+   <p class="note">Initial preload 15.1 kN (0.7 Sy, class 8.8), bolt stiffness ≈ 270 N/µm. Recommended tightening torque: 24 N·m dry, 18 N·m lubricated. Clean, deburred faces matter as much as torque.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>Where the checks start: the free-body diagram</h2>
+   <p>My free-body diagram of the whole shaft line, from the motor to the last blower.</p>
+   <div class="shots one">
+  <figure><img src="img/daikin-fbd.jpg" alt="Weights of the motor-side parts, coupling and four blowers along the shaft (N), and the two bearing reactions R1 and R2, with spans in inches."><figcaption>Weights of the motor-side parts, coupling and four blowers along the shaft (N), and the two bearing reactions R1 and R2, with spans in inches.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>My part in the team</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Loads.</b> Converted motor power to torque over the speed range (3.6 to 10.7 N·m), estimated the weight of every component and drew the free-body diagram of the whole shaft line, about 271 N in total.</div>
+    <div><b>Shafts.</b> Built shear and bending-moment diagrams, then checked static strength with Tresca and von Mises and fatigue life with four mean-stress criteria.</div>
+    <div><b>Connections.</b> Sized the keys for shear and crushing, checked the coupling hub, set the bolt tightening torque and modelled how burrs at the joint eat into preload.</div>
+    <div><b>Elastomer, bearings, vibration.</b> Checked the rubber spider against its allowable stress, selected the bearings by L10 life and calculated the shaft's critical speed.</div>
+    <div><b>FEA, with the team.</b> Imported the supplier STEP assembly into ANSYS Mechanical: 11 bodies, frictional and bonded contacts, gravity, torque and rotational speed, about 73,000 nodes.</div>
+   </div>
+   <ul class="tools"><li>SolidWorks</li><li>ANSYS Mechanical</li><li>Free-body diagrams</li><li>Goodman / Soderberg / Gerber</li><li>Von Mises, Tresca</li><li>Bearing L10 life</li><li>Critical speed</li><li>Bolt preload</li></ul>
+  </div>
+  <div class="panel">
+   <h2>The design proposal I wrote</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>1 · Change the coupling spider to polyurethane.</b> The SBR rubber element runs at about 4.75 MPa, at the top of its 2 to 5 MPa range, and also sits near its temperature limit in HVAC service. Polyurethane (5 to 15 MPa) gives real margin.</div>
+    <div><b>2 · Shorten the unsupported shaft.</b> Most of the bending moment builds up along the long fan shaft and peaks near the second bearing, which carries about three quarters of the load. Moving that bearing closer or adding an intermediate bearing between the blowers cuts the moment most.</div>
+    <div><b>3 · Control the bolted joint.</b> Specify the tightening torque and deburred, clean seating faces, since a few microns of settling remove a large share of preload.</div>
+    <div><b>4 · Keep the speed window.</b> The first critical speed is about 3,640 rpm, 2.4 times the top operating speed, so the drive runs clear of resonance; any speed increase should be re-checked.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>What I learned</h2>
+  <div class="steps">
+   <div><b>The weak link is rarely the obvious part.</b> The steel shafts had margin; the rubber spider and a burr under a bolt head did not.</div>
+   <div><b>Units and assumptions decide the answer.</b> Mixing inch and SI units, or picking the wrong span, can flip a check from safe to failed, so every hand result needs a second path such as FEA.</div>
+   <div><b>Design for the field, not the drawing.</b> Twenty years of continuous running means billions of revolutions; fatigue, temperature and assembly quality matter more than the static load.</div>
+  </div>
+  <div class="scope">
+   <p><b>Scope.</b> A one-semester industry challenge set by DAIKIN for the Machine Element Design course. Team project: within the team, I did the calculations, the design and the proposal. Supplier part numbers and drawings are not shown.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Portfolio case 3 of 6</div></footer>
+
+<script>
+{
+const figs=[['3/4 HP','ECM motor, 500 to 1,500 rpm, up to 10.7 N·m'],['4','blowers on one 1.7 m hollow shaft, two bearings'],['2.4×','margin between top speed and the first critical speed'],['~73k','nodes in our ANSYS model of the full assembly']];
+document.getElementById('c3-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['ECM motor','3/4 HP','',''],['Motor shaft','Ø 0.5 in solid','',''],['Jaw coupling','SBR spider','At its stress limit',1],['Fan shaft','Ø 1.25 in hollow','Long unsupported span',1],['Blowers 1–2','~39 N each','',''],['Bearing 1','~23% of load','',''],['Blower 3','','',''],['Bearing 2','~77% of load','Highest load, peak moment',1],['Blower 4','overhung','','']];
+document.getElementById('c3-line').innerHTML=steps.map(s=>`<li class="${s[3]?'hot':''}"><span class="dot"></span><span class="st">${s[0]}</span>${s[1]?`<span class="sub">${s[1]}</span>`:''}${s[2]?`<span class="df">${s[2]}</span>`:''}</li>`).join('');
+const checks=[['Motor shaft, static (von Mises)','n ≈ 4.7','ok','Safe'],['Motor shaft, fatigue (Goodman)','n ≈ 2.4','ok','Safe'],['Keys, shear and crushing','3.6 / 7.3 ksi','ok','Safe'],['Coupling hub, shear','≈ 0.6 ksi','ok','Safe'],['Coupling spider, SBR','4.75 of 2–5 MPa','bad','At limit'],['Bearings, SKF 6200 series','C/P ≈ 73','ok','Long life'],['Critical speed','3,640 vs 1,500 rpm','ok','No resonance']];
+document.getElementById('c3-checks').innerHTML='<tr><th>Element and check</th><th>Result</th><th>Status</th></tr>'+checks.map(c=>`<tr><td>${c[0]}</td><td class="v">${c[1]}</td><td class="${c[2]}">${c[3]}</td></tr>`).join('');
+const pre=[['No settling',100],['20 µm burr',64.3],['30 µm burr',46.4],['40 µm burr',28.6]];
+document.getElementById('c3-preload').innerHTML=pre.map((r,i)=>`<span>${r[0]}</span><span class="b"><span class="${i?'r':''}" style="width:${r[1]}%"></span></span><span class="v">${r[1]}%</span>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c4">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Case study · ANMARK3D industry challenge, Tec de Monterrey · 2026</span>
+   <h1>Colour and additive did not change the strength of the printed parts, and that was the answer</h1>
+   <p class="lede">A 3D-printing company wanted to know whether filament colour and an additive change the tensile strength of PLA parts. We ran a randomised full-factorial experiment on 30 printed specimens and analysed it in Minitab. The data showed no significant effect: the spread between specimens was far larger than any difference between settings.</p>
+  </div>
+  <div class="figs" id="c4-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>The experiment, from question to conclusion</h3>
+  <ol class="line" id="c4-line"></ol>
+  <div class="key"><span>Full factorial 2 × 3, five replicates per combination, run order randomised in Minitab</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel chart">
+   <h2>Every combination lands in the same band</h2>
+   <p>Ultimate tensile strength per combination: mean (dot) and range of the five specimens (line).</p>
+   <div id="c4-cells"></div>
+   <p class="note">Strength computed from the tensile machine's force record and the nominal specimen cross-section. The differences between means (under 8 units) are small next to the spread inside each group (about 16 units standard deviation).</p>
+  </div>
+  <div class="panel chart">
+   <h2>No factor comes close to significance</h2>
+   <p>ANOVA p-values for each term; a term matters only below the 0.05 line.</p>
+   <div id="c4-pvals"></div>
+   <p class="note">General full-factorial model in Minitab. Model R² ≈ 2.4%: almost all of the variation is specimen-to-specimen noise, not the factors.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>What I did</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Frame the question.</b> Turned the company's question into a response variable (tensile strength), two factors and their levels: two filament colours, and no additive, 5% or 10% additive.</div>
+    <div><b>Design.</b> Built a 2 × 3 full-factorial design with five replicates, 30 runs, and let Minitab randomise the run order so time and machine drift could not bias one setting.</div>
+    <div><b>Measure.</b> Processed the raw tensile-test records (time, displacement, force) into stress values and the ultimate strength of each specimen.</div>
+    <div><b>Analyse.</b> Fitted the factorial model, read the ANOVA, the residual plots and the main-effects and interaction plots.</div>
+   </div>
+   <ul class="tools"><li>Design of experiments</li><li>Full factorial</li><li>Randomisation</li><li>Minitab</li><li>ANOVA</li><li>Main-effects and interaction plots</li><li>Tensile testing</li></ul>
+  </div>
+  <div class="panel">
+   <h2>What it means for the company</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>No penalty for colour or additive.</b> Within this range, the company can choose colour and additive for looks, cost or printability without expecting a strength change.</div>
+    <div><b>Attack the scatter instead.</b> The real lever is the variation between specimens. Print parameters, orientation, layer adhesion and specimen preparation are the next candidates.</div>
+    <div><b>Plan the next round with power in mind.</b> With this much noise, detecting a small effect would need more replicates or a tighter process. A short power analysis should set the sample size before the next test.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>What I learned</h2>
+  <div class="steps">
+   <div><b>"Not significant" is a finding.</b> It saves the company from changing a process for an effect that is not there.</div>
+   <div><b>Noise sets the limit.</b> Before comparing settings, know how much parts vary at one setting; otherwise every comparison is a guess.</div>
+   <div><b>Randomise, always.</b> A randomised run order is cheap insurance against drift that would otherwise look like an effect.</div>
+  </div>
+  <div class="scope">
+   <p><b>Scope.</b> A team challenge in the Failure Analysis and Prevention course, set with ANMARK3D. The page shows our design, data and conclusions.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Portfolio case 4 of 6</div></footer>
+
+<script>
+{
+const figs=[['30','printed specimens tested to failure'],['2 × 3','factors: colour × additive (0, 5, 10%)'],['p > 0.5','for colour, additive and their interaction'],['2.4%','of the variation explained by the factors']];
+document.getElementById('c4-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Question','does colour or additive change strength?'],['Factors','colour ×2, additive ×3'],['Design','full factorial, 5 replicates'],['Randomise','30 runs in random order'],['Test','tensile test to failure'],['ANOVA','Minitab factorial model'],['Conclude','no significant effect']];
+document.getElementById('c4-line').innerHTML=steps.map(s=>`<li><span class="dot"></span><span class="st">${s[0]}</span><span class="sub">${s[1]}</span></li>`).join('');
+const cells=[['No additive · Colour 1',236.3,219.7,277.8],['No additive · Colour 2',234.2,217.0,258.7],['5% additive · Colour 1',237.6,213.9,270.6],['5% additive · Colour 2',233.2,218.7,254.8],['10% additive · Colour 1',234.5,221.9,249.2],['10% additive · Colour 2',230.0,211.2,250.9]];
+const W=560,rh=38,lw=170,pr=48,H=cells.length*rh+34,lo=200,hi=290;
+const x=v=>lw+(v-lo)/(hi-lo)*(W-lw-pr);
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mean and range of tensile strength for six combinations, all means between 230 and 238">`;
+[200,220,240,260,280].forEach(v=>{s+=`<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="${H-24}" stroke="var(--rule)"/><text x="${x(v)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${v}</text>`});
+cells.forEach((c,i)=>{const y=i*rh+18;s+=`<text x="0" y="${y+4}" font-size="13" fill="var(--ink)">${c[0]}</text><line x1="${x(c[2])}" x2="${x(c[3])}" y1="${y}" y2="${y}" stroke="var(--teal)" stroke-width="3" stroke-linecap="round" opacity=".45"/><circle cx="${x(c[1])}" cy="${y}" r="6" fill="var(--teal)"/><text x="${W}" y="${y+4}" text-anchor="end" font-size="13" fill="var(--ink)" style="font-variant-numeric:tabular-nums">${c[1].toFixed(1)}</text>`});
+document.getElementById('c4-cells').innerHTML=s+'</svg>';
+const pv=[['Colour',0.565],['Additive',0.900],['Colour × additive',0.985]];
+const W2=560,H2=pv.length*46+40,lw2=150,x2=v=>lw2+v*(W2-lw2-60);
+let t=`<svg viewBox="0 0 ${W2} ${H2}" role="img" aria-label="p-values: colour 0.565, additive 0.900, interaction 0.985, all far above 0.05">`;
+[0,0.25,0.5,0.75,1].forEach(v=>{t+=`<line x1="${x2(v)}" x2="${x2(v)}" y1="0" y2="${H2-24}" stroke="var(--rule)"/><text x="${x2(v)}" y="${H2-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${v}</text>`});
+pv.forEach((p,i)=>{const y=i*46+10;t+=`<text x="0" y="${y+16}" font-size="13" fill="var(--ink)">${p[0]}</text><rect x="${lw2}" y="${y+2}" width="${x2(p[1])-lw2}" height="20" rx="2" fill="var(--teal)"/><text x="${x2(p[1])+8}" y="${y+17}" font-size="13" fill="var(--ink)">${p[1].toFixed(3)}</text>`});
+t+=`<line x1="${x2(.05)}" x2="${x2(.05)}" y1="0" y2="${H2-24}" stroke="#c8372d" stroke-width="2"/><text x="${x2(.05)+4}" y="${H2-28}" font-size="12" fill="#c8372d">0.05</text>`;
+document.getElementById('c4-pvals').innerHTML=t+'</svg>';
+}
+</script>
+
+</div>
+<div class="case" id="c5">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Case study · Lean Six Sigma Green Belt, VantTEC autonomous-vehicles lab · 2026</span>
+   <h1>From a 15-minute hunt for every tool to under 3 minutes</h1>
+   <p class="lede">My individual Green Belt project, applied for real. Five student teams building autonomous vehicles shared one lab, and nobody could find tools or parts. I led a 5S and visual-management rollout and wrote the control plan to keep it in place.</p>
+  </div>
+  <div class="figs" id="c5-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>The 5S rollout I planned and led, over eight weeks</h3>
+  <ol class="line" id="c5-line"></ol>
+  <div class="key"><span>From my Gantt. Team leads and lab administration owned the steps after planning; I coordinated across all five teams.</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Search time cut by about 80%</h2>
+   <p>Average time to find a tool, material or component, minutes.</p>
+   <div class="ba"><div><b>15+</b><span style="height:80%;background:#c8372d"></span></div><div><b>&lt; 3</b><span style="height:16%;background:var(--teal)"></span></div></div>
+   <div class="blab"><span>Before: no fixed places, no labels</span><span>After: fixed, labelled locations</span></div>
+   <p class="note">Measured with timed blind search tests, per the control plan (SOP-06 and SOP-10).</p>
+  </div>
+  <div class="panel">
+   <h2>The root cause: nothing was standardised</h2>
+   <p>My Ishikawa diagram for "lab inventory out of control", with the strongest cause in each branch.</p>
+   <div class="bars" id="c5-ishi"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>The lab, from the project photos</h2>
+   <p>Photos from my Green Belt presentation, in the order of the 5S steps.</p>
+   <div class="shots">
+  <figure><img src="img/vt-start.jpg" alt="Start: tools and parts left on a shared desk."><figcaption>Start: tools and parts left on a shared desk.</figcaption></figure>
+  <figure><img src="img/vt-sort.jpg" alt="Sort: everything laid out so it could be classified and kept or removed."><figcaption>Sort: everything laid out so it could be classified and kept or removed.</figcaption></figure>
+  <figure><img src="img/vt-drawers.jpg" alt="Set in order: labelled drawers for small parts."><figcaption>Set in order: labelled drawers for small parts.</figcaption></figure>
+  <figure><img src="img/vt-clear.jpg" alt="Shine: a cleared work area."><figcaption>Shine: a cleared work area.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>What I did</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Define.</b> Built the A3, a 5W2H problem statement and a SMART goal: search time from 15+ minutes to under 3, within 12 to 16 weeks, with no major investment.</div>
+    <div><b>Measure.</b> Mapped the current search-and-use process as a swim lane and found the bottleneck: visual search with no fixed locations, no labels and no return rule, so the chaos fed itself.</div>
+    <div><b>Analyse.</b> Ran an Ishikawa across six categories; every branch pointed to missing standards for storage, identification and returns.</div>
+    <div><b>Improve.</b> Ran a brainstorm with six members (18 ideas), chose 5S with visual management, and planned the rollout in an 8-week Gantt with owners.</div>
+    <div><b>Control.</b> Wrote a 10-point control plan, SOP-01 to SOP-10, with limits, measurement method, frequency, owner and reaction rule for each.</div>
+   </div>
+   <ul class="tools"><li>A3</li><li>5W2H</li><li>SMART goals</li><li>Swim lane</li><li>Ishikawa</li><li>Brainstorming</li><li>Gantt</li><li>5S</li><li>Visual management</li><li>Control plan</li></ul>
+  </div>
+  <div class="panel">
+   <h2>How the gain is held</h2>
+   <p>Selected points from my control plan.</p>
+   <table class="ctrl" id="c5-ctrl"></table>
+   <p class="note">Selling unneeded equipment found in the sort step brings about 2,000 MXN (≈ 115 USD) a year, used to buy consumables such as 3D-printing filament.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>What I learned</h2>
+  <div class="steps">
+   <div><b>Small waste adds up.</b> Fifteen minutes per search, times many people and five projects, is a real productivity loss hidden in everyday work.</div>
+   <div><b>Physical order is the easy half.</b> Labels and shelves take days; keeping them takes rules, audits and people who own each area.</div>
+   <div><b>Leading without authority.</b> Coordinating five teams that do not report to me meant agreeing on shared rules, not giving orders.</div>
+  </div>
+  <div class="scope">
+   <p><b>Scope.</b> Individual Green Belt project, May 2026, completed for my Lean Six Sigma Green Belt certification from International Lean Six Sigma (ILSS). The savings figure is small and honest: the main gain is time, not money.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Portfolio case 5 of 6</div></footer>
+
+<script>
+{
+const figs=[['15+ → <3','minutes to find a tool, before and after'],['~80%','less time spent searching'],['5','student project teams sharing one lab'],['10','control-plan standards, SOP-01 to SOP-10']];
+document.getElementById('c5-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['Plan','scope, owners, baseline','Week 1'],['Sort','remove what is not needed','Weeks 1–2'],['Set in order','fixed places, floor marks','Weeks 2–4'],['Label','visual ID and codes','Weeks 3–4'],['Shine','clean-down at end of session','Weeks 4–5'],['Standardise','return rules, training','Weeks 5–7'],['Sustain','audits, re-timed search','Weeks 6–8']];
+document.getElementById('c5-line').innerHTML=steps.map(s=>`<li><span class="dot"></span><span class="st">${s[0]}</span><span class="sub">${s[1]}</span><span class="wk">${s[2]}</span></li>`).join('');
+const ishi=[['Method','No storage standard, no return protocol, no 5S in place'],['People','Items left in the wrong place; frequent member rotation'],['Materials','Small, similar-looking parts, unlabelled, shared by 5 teams'],['Equipment','No inventory software or tracking; boxes with no ID'],['Measurement','Search time and loans never measured or logged'],['Environment','Crowded shared space, storage spread over many zones']];
+document.getElementById('c5-ishi').innerHTML=ishi.map(r=>`<b>${r[0]}</b><span>${r[1]}</span>`).join('');
+const ctrl=[['SOP-01','Sort','0 unneeded items; weekly red-tag audit'],['SOP-02','Fixed locations','100% of parts in a labelled place; weekly check'],['SOP-05','Returns','Tools back within 10 min of use; loan log'],['SOP-06','Search time','≤ 2 min in monthly blind test; root cause if over'],['SOP-08','5S audit','Score ≥ 80/100; action plan within 5 days if under 60'],['SOP-10','Final validation','Timed tests vs baseline at project close']];
+document.getElementById('c5-ctrl').innerHTML='<tr><th>SOP</th><th>Controls</th><th>Limit and check</th></tr>'+ctrl.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td><td>${c[2]}</td></tr>`).join('');
+}
+</script>
+
+</div>
+<div class="case" id="c6">
+
+<header class="band">
+ <div class="wrap head">
+  <div>
+   <span class="tag">Case study · DMG MORI and Rosswag, industry project at TH Brandenburg · 2026–27, in progress</span>
+   <h1>Getting measurement data from the quality lab to the operator in time to act</h1>
+   <p class="lede">A five-person industry project for DMG MORI, with the forging company Rosswag as end client. Today, results from the ZEISS measuring machines sit in a quality database; we are building a Tulip shop-floor app that shows operators when a part is out of tolerance and what to do next. I lead the project and the client contact and design the user interface.</p>
+  </div>
+  <div class="figs" id="c6-figs"></div>
+ </div>
+</header>
+
+<section class="route">
+ <div class="wrap">
+  <h3>The data route we are building, from measuring machine to operator decision</h3>
+  <ol class="line" id="c6-line"></ol>
+  <div class="key"><span><i class="f"></i>Part I lead</span><span><i></i>Part led by teammates</span><span><i class="r"></i>Where an out-of-tolerance result triggers an alert</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div class="panel tl">
+   <h2>A 17-week plan, run in sprints</h2>
+   <p>Main phases and milestones, October 2026 to January 2027.</p>
+   <div id="c6-tl"></div>
+   <p class="note">Weekly meetings with the DMG MORI product owner; no project work over the Christmas break. Plan built in our team Gantt with owners and a risk register.</p>
+  </div>
+  <div class="panel">
+   <h2>My role in a five-person team</h2>
+   <p>Roles as agreed in our project plan.</p>
+   <table class="team" id="c6-team"></table>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="panel">
+   <h2>How we run the project</h2>
+   <p>Our team board in Microsoft Planner, organised by PDCA phase.</p>
+   <div class="shots one">
+  <figure><img src="img/dmg-planner.jpg" alt="Tasks and improvement tools sorted into Plan, Do, Check and Adjust columns, with owners and due dates."><figcaption>Tasks and improvement tools sorted into Plan, Do, Check and Adjust columns, with owners and due dates.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>What I do</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Lead the client side.</b> Weekly meetings with the DMG MORI product owner, and the requirements meeting with Rosswag. I prepared its agenda and an 18-question list covering data access, confidentiality, the current out-of-tolerance process, the operator's decisions and how success will be measured.</div>
+    <div><b>Set the scope.</b> Turned the answers into an MVP scope with MoSCoW priorities and the KPIs the app should show, for sign-off by the product owner.</div>
+    <div><b>Design the interface.</b> Wireframes for operator and engineer screens, then building them in Tulip: part selection, OK/NOK view against tolerances and alerts.</div>
+    <div><b>Present and hand over.</b> Mid-term and final presentations with live demo, the operator user manual and the handover walkthrough with the client.</div>
+   </div>
+   <ul class="tools"><li>Tulip</li><li>ZEISS PiWeb</li><li>ZEISS CALYPSO data</li><li>Scrum</li><li>Microsoft Planner</li><li>MoSCoW</li><li>Wireframing</li><li>SPC / Cp, Cpk</li><li>Gantt and risk register</li></ul>
+  </div>
+  <div class="panel">
+   <h2>Key questions we had to answer early</h2>
+   <div class="steps" style="grid-template-columns:minmax(0,1fr)">
+    <div><b>Data access.</b> Can we reach the PiWeb server, or must we work from an export? We planned the MVP on exported or synthetic data so the project could not stall on IT access.</div>
+    <div><b>Confidentiality.</b> May measurement data be stored in the Tulip cloud, and does it need anonymising?</div>
+    <div><b>The operator's decision.</b> When a part is out of tolerance, should the app support release, rework, scrap, stopping the machine or calling quality, and who sees it today?</div>
+    <div><b>Success.</b> Which baseline (scrap per month, reaction time to a deviation, OEE) proves the app made a difference?</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>What I am learning</h2>
+  <div class="steps">
+   <div><b>Ask about data before designing.</b> Access, format and confidentiality decide what can be built far more than features do.</div>
+   <div><b>Design for the person at the machine.</b> An alert is only useful if the operator knows what to do next.</div>
+   <div><b>Leading in German industry.</b> Running weekly client meetings and an international team of five in an agile setup.</div>
+  </div>
+  <div class="scope">
+   <p><b>Scope.</b> Work in progress: the final presentation is on 15 January 2027 and handover on 29 January. This page shows the plan, my role and the work so far, not final results. No client data is shown.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Portfolio case 6 of 6</div></footer>
+
+<script>
+{
+const figs=[['17','weeks from kick-off to handover'],['5','students, five roles, one Scrum team'],['3','companies: DMG MORI, Rosswag, ZEISS data'],['18','questions I prepared for the client meeting']];
+document.getElementById('c6-figs').innerHTML=figs.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const steps=[['CMM measurement','ZEISS CALYPSO',''],['PiWeb server','quality database',''],['Connector','Tulip ↔ PiWeb API',''],['Tulip Tables','data model',''],['Operator app','screens and UI','mine'],['OK / NOK check','vs tolerances','hot'],['Decision','release, rework, scrap','mine']];
+document.getElementById('c6-line').innerHTML=steps.map(s=>`<li class="${s[2]}"><span class="dot"></span><span class="st">${s[0]}</span><span class="sub">${s[1]}</span></li>`).join('');
+const ph=[['Onboarding and set-up',1,3],['Requirements and MVP scope',4,3],['Data from PiWeb',4,11],['UI design and build',6,4],['App logic and analytics',6,9],['Testing and validation',11,5],['Presentations and handover',8,10]];
+const ms=[[1,'Kick-off'],[5,'Client meeting'],[9,'Mid-term'],[15,'Final'],[17,'Handover']];
+const W=560,lw=180,rh=26,top=10,H=top+ph.length*rh+52,wk=(W-lw-10)/17,x=w=>lw+(w-1)*wk;
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="17-week plan with seven phases and milestones at weeks 1, 5, 9, 15 and 17">`;
+s+=`<rect x="${x(12)}" y="0" width="${wk*2}" height="${top+ph.length*rh}" fill="var(--panel)"/><text x="${x(13)}" y="${top+ph.length*rh-4}" text-anchor="middle" font-size="11" fill="var(--mute)">break</text>`;
+ph.forEach((p,i)=>{const y=top+i*rh;s+=`<text x="0" y="${y+15}" font-size="12.5" fill="var(--ink)">${p[0]}</text><rect x="${x(p[1])}" y="${y+4}" width="${p[2]*wk-2}" height="14" rx="2" fill="var(--teal)" opacity="${i==1||i==3?1:.45}"/>`});
+const yb=top+ph.length*rh+8;
+s+=`<line x1="${lw}" x2="${W-10}" y1="${yb}" y2="${yb}" stroke="var(--ink)"/>`;
+ms.forEach(m=>{const cx=x(m[0])+wk/2;s+=`<rect x="${cx-5}" y="${yb-5}" width="10" height="10" transform="rotate(45 ${cx} ${yb})" fill="var(--ink)"/><text x="${cx}" y="${yb+22}" text-anchor="middle" font-size="11" fill="var(--mute)">${m[1]}</text>`});
+document.getElementById('c6-tl').innerHTML=s+'</svg>';
+const team=[['Me','Project lead and client contact; UI/UX design',1],['Teammate','Planning, controlling and documentation',0],['Teammate','Data and integration engineer (ZEISS PiWeb)',0],['Teammate','Scrum Master; SPC and Lean Six Sigma analytics',0],['Teammate','Tulip app logic, triggers and alerts',0]];
+document.getElementById('c6-team').innerHTML='<tr><th>Who</th><th>Role</th></tr>'+team.map(t=>`<tr class="${t[2]?'me':''}"><td>${t[0]}</td><td>${t[1]}</td></tr>`).join('');
+}
+</script>
+
+</div>
+<div class="fr"><section class="sheet close-sheet">
+ <div class="wrap cols">
+  <div class="panel">
+   <h2>Training and certifications</h2>
+   <dl class="spec" id="certs"></dl>
+  </div>
+  <div class="panel">
+   <h2>Let's talk</h2>
+   <p>I am looking for an internship and/or thesis in Germany in manufacturing, quality or product development, ideally in the automotive industry. My visa allows work of up to 140 days a year during my studies.</p>
+   <div class="contact">
+    <p><b>Joshua G. Martínez Zamora</b><br>Brandenburg an der Havel, Germany</p>
+    <p><a href="mailto:joshua.mtzz.2005@gmail.com">joshua.mtzz.2005@gmail.com</a><br><a href="https://linkedin.com/in/joshua-martinez-zamora-3ba08b355">linkedin.com/in/joshua-martinez-zamora-3ba08b355</a></p>
+   </div>
+   <p class="mute" style="margin-top:18px;font-size:14px">Student teams: VantTEC (autonomous vehicles, financial director), Electratón and FSAE (Formula Student), Tec Consulting Club, IMPULSO mechanical engineering congress.</p>
+   <p class="mute" style="margin-top:8px;font-size:14px">Community service, 2022 – 2023: volunteer tutor in Spanish, maths and English for students aged 7 to 18, and refurbishing school areas for children aged 7 to 10.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="sheet" style="border:0"><div class="wrap">Joshua G. Martínez Zamora · Mechanical Engineering, Tecnológico de Monterrey and TH Brandenburg · Engineering portfolio</div></footer>
+
+
+</div>
+<script>
+{
+const facts=[['6','industry cases, five with company partners'],['Green Belt','Lean Six Sigma, ILSS, 2026'],['3','languages: Spanish, English, German']];
+document.getElementById('facts').innerHTML=facts.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
+const skills=[['CAD / CAE','SolidWorks, ANSYS Mechanical, ANSYS Fluent (CFD), GD&T'],['Quality and Lean','DMAIC, 8D, SIPOC, FMEA, root cause analysis, 5S, Gemba walks, TPM, FTQ / DPMO tracking'],['Statistics','Minitab: DOE, ANOVA, Pareto'],['Materials and failure','Fractography, hardness testing, optical metallography, SEM'],['Machine design','Shafts, keys, bolted joints, bearings, couplings, fatigue, critical speed'],['Project management','SCRUM, APQP, Gantt, Siemens PLM, Microsoft Planner'],['Finance','Budget planning, sponsor negotiation, grant management'],['IT','Python, MATLAB, Excel, Microsoft Office']];
+document.getElementById('skills').innerHTML=skills.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
+const cases=[
+ ['Paint drove almost half of the plant\'s scrap, and two programs drove three quarters of that','IAC, Tier-1 automotive interiors · Green Belt project · DMAIC','Pareto','scrap data, process map, root causes, proposals'],
+ ['Why does a 4340 steel mandrel crack suddenly after about 30 forging sequences?','FRISA Aerospace · failure analysis and TPM','~30','sequences to failure, three root-cause factors'],
+ ['Finding the weak links in a 1.7 m HVAC blower drive before it fails in the field','DAIKIN · machine element design','2.4×','margin to the first critical speed'],
+ ['Colour and additive did not change the strength of the printed parts, and that was the answer','ANMARK3D · design of experiments in Minitab','30','PLA specimens, full factorial'],
+ ['From a 15-minute hunt for every tool to under 3 minutes','VantTEC lab · Lean Six Sigma Green Belt · 5S','~80%','less search time'],
+ ['Getting measurement data from the quality lab to the operator in time to act','DMG MORI and Rosswag · TH Brandenburg · in progress','17','weeks, project lead']];
+const urls=['XySt5cjNWRfzZPaeLJd7za','Veh1ccdA9VTuQ9Y86cubHe','SXPcWrcyiLMwkdrpp8B44M','XbQ1c4mHQETVyZ3BFDstyV','DsaPDX9GYJxXqayNwqUqgX','KShETyPxgtJZJBQqRx9D23'];
+document.getElementById('idx').innerHTML=cases.map((c,i)=>`<li><span class="n">${i+1}</span><a href="#c${i+1}"><span class="t">${c[0]}<span class="w">${c[1]}</span></span></a><span class="f"><span class="num">${c[2]}</span><small>${c[3]}</small></span></li>`).join('');
+const certs=[['05/2026','<b>Lean Six Sigma Green Belt</b> (50 h), International Lean Six Sigma'],['11/2025','Lean Six Sigma Yellow Belt (20 h), International Lean Six Sigma'],['04/2025','Lean Six Sigma White Belt (4 h) and Lean Leader, International Lean Six Sigma'],['2026','Common Purpose, U21 Global Citizens: intercultural competence and leadership'],['06/2025','Map the System, University of Oxford, Saïd Business School: systems thinking'],['05/2025','Conscious Leadership, Tecnológico de Monterrey'],['10–12/2024','Welding Inspection Specialist, AWS B5.2 (40 h)'],['06/2024','Diploma in Solar Energy, Isolenum Innovación Sustentable']];
+document.getElementById('certs').innerHTML=certs.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
+}
+</script>
+</body>
+</html>
