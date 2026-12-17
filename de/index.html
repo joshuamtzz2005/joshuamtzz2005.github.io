@@ -446,6 +446,7 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
 </style>
 <meta name="description" content="Engineering portfolio of Joshua G. Martínez Zamora, mechanical engineering student (Tecnológico de Monterrey and TH Brandenburg).">
 <style>.topnav{position:sticky;top:0;z-index:10;display:flex;justify-content:flex-end;gap:16px;align-items:center;padding:8px max(5vw,16px);background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid #dfe3e6;font:600 14px/1.4 Inter,system-ui,sans-serif}.topnav a{color:#0b5d63;text-decoration:none}.topnav a.on{color:#14161a;text-decoration:underline}.topnav .sp{flex:1;color:#5a636b;font-weight:500}.case{scroll-margin-top:44px}@media print{.topnav{display:none}}</style>
+<style id="scope-nobreak">@media print{.scope{break-inside:avoid}h2,h3{break-after:avoid}}</style>
 </head>
 <body>
 <nav class="topnav"><span class="sp">Joshua G. Martínez Zamora</span><a href=".././" hreflang="en">EN</a><a class="on" href="./" hreflang="de">DE</a><a href="../Joshua_Martinez_Portfolio_DE.pdf" download>PDF herunterladen</a></nav>
@@ -474,7 +475,7 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
     <dl class="spec">
      <dt>09/2026 – 08/2027</dt><dd><b>TH Brandenburg</b>, Maschinenbau, DHIK-Doppelabschlussprogramm</dd>
      <dt>2023 – 2027</dt><dd><b>Tecnológico de Monterrey</b>, B.Sc. Maschinenbau</dd>
-     <dt>08/2020 – 05/2023</dt><dd><b>International Baccalaureate Diploma</b>, Oberstufe des Tecnológico de Monterrey: Business and Management (HL), Mathematik und Physik (SL), Extended Essay in Physik über Kernspaltung und Kernfusion</dd>
+     <dt>08/2020 – 05/2023</dt><dd><b>International Baccalaureate Diploma</b>, Oberstufe des Tecnológico de Monterrey: Business and Management (HL), Mathematik und Physik (SL)</dd>
      <dt>06/2022 – 07/2022</dt><dd><b>Introduction to Engineering Programme</b> in Deutschland, mit Werksbesichtigungen bei Porsche, BMW, Mercedes-Benz und Volkswagen</dd>
     </dl>
     <h3 style="margin-top:22px">Sprachen</h3>
@@ -521,13 +522,13 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
  <div class="wrap cols">
   <div class="panel">
    <h2>Vier Fehlerfamilien erklären 61 % des lackbedingten Ausschusses</h2>
-   <p>Kosten der lackbedingten Fehlercodes, April 2026, USD.</p>
+   <p>Kosten der lackbedingten Fehlercodes, April 2026, EUR.</p>
    <div class="bars" id="c1-pareto"></div>
-   <p class="note">Verunreinigung fasst zwei Verunreinigungscodes zusammen. Daten aus dem monatlichen Ausschussbericht des Werks.</p>
+   <p class="note">Verunreinigung fasst zwei Verunreinigungscodes zusammen. Daten aus dem monatlichen Ausschussbericht des Werks, von USD in EUR umgerechnet (etwa 0,94 EUR pro USD).</p>
   </div>
   <div class="panel">
    <h2>Zwei Programme tragen 75 % des Lackausschusses</h2>
-   <p>Lackausschuss nach Fahrzeugprogramm, Januar bis April 2026, USD.</p>
+   <p>Lackausschuss nach Fahrzeugprogramm, Januar bis April 2026, EUR.</p>
    <div class="bars" id="c1-programs"></div>
    <p class="note">Programme anonymisiert. Ein Türverkleidungs- und ein Instrumententafel-Programm liegen vorn.</p>
   </div>
@@ -537,8 +538,8 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
 <section class="band" style="padding-top:0">
  <div class="wrap cols">
   <div class="panel">
-   <h2>Ein stabiles Grundniveau von etwa 20 Tsd. USD pro Monat</h2>
-   <p>Monatlicher Lackausschuss, 2026, USD.</p>
+   <h2>Ein stabiles Grundniveau von etwa 18,7 Tsd. EUR pro Monat</h2>
+   <p>Monatlicher Lackausschuss, 2026, EUR.</p>
    <div class="months" id="c1-months"></div>
    <div class="mlab" id="c1-mlab"></div>
   </div>
@@ -546,11 +547,11 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
    <h2>Was ich getan habe</h2>
    <div class="steps" style="grid-template-columns:minmax(0,1fr)">
     <div><b>Define.</b> Den gesamten Lackierprozess als SIPOC mit Swimlanes dargestellt: Lieferanten, Inputs, die elf Prozessschritte, Outputs und Kunden vom Tier 1 bis zum OEM.</div>
-    <div><b>Measure.</b> Mit dem Ausschussreporting des Werks (Zehntausende Ausschussdatensätze pro Jahr) gearbeitet, um den Lackausschuss pro Monat, Programm und Fehlercode zu beziffern.</div>
-    <div><b>Analyse.</b> Pareto-Auswertungen erstellt, um die wenigen wichtigen von den vielen kleinen Ursachen zu trennen, und jede Fehlerfamilie dem Prozessschritt zugeordnet, an dem sie entsteht. Der Reinigungsbereich zeigte sich als Hauptquelle von Fehlern und Verschwendung.</div>
+    <div><b>Measure.</b> Mit dem Ausschussreporting des Werks (Zehntausende Ausschussdatensätze pro Jahr) gearbeitet, um den Lackausschuss pro Monat, Programm und Fehlercode zu beziffern, mit First Time Quality (FTQ) als Kennzahl für die Prozessqualität. Gemba Walks und Qualitätsprüfungen an der Linie begleitet.</div>
+    <div><b>Analyse.</b> Pareto-Auswertungen erstellt, um die wenigen wichtigen von den vielen kleinen Ursachen zu trennen, und jede Fehlerfamilie dem Prozessschritt zugeordnet, an dem sie entsteht. Fehlermöglichkeiten mit einer FMEA bewertet. Der Reinigungsbereich zeigte sich als Hauptquelle von Fehlern und Verschwendung.</div>
     <div><b>Improve (vorgeschlagen).</b> Maßnahmen für den Reinigungsbereich empfohlen, beginnend mit einer standardisierten Reinigung (siehe unten).</div>
    </div>
-   <ul class="tools"><li>DMAIC</li><li>SIPOC</li><li>Swimlane-Darstellung</li><li>Pareto-Analyse</li><li>Excel-Pivot-Tabellen</li><li>Lean Six Sigma Green Belt</li></ul>
+   <ul class="tools"><li>DMAIC</li><li>SIPOC</li><li>Swimlane-Darstellung</li><li>Pareto-Analyse</li><li>FMEA</li><li>FTQ</li><li>Gemba Walks</li><li>Excel-Pivot-Tabellen</li><li>Lean Six Sigma Green Belt</li></ul>
   </div>
  </div>
 </section>
@@ -579,7 +580,7 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
    <div><b>Erst die Prozesslandkarte, dann die Daten.</b> Ohne Prozesslandkarte sind Fehlercodes nur Etiketten; mit ihr zeigt jeder auf einen Schritt und einen Verantwortlichen.</div>
   </div>
   <div class="scope">
-   <p><b>Umfang.</b> Meine Mitarbeit an diesem Projekt endete mit meinem Wechsel nach Deutschland für das Doppelabschlusssemester. Diese Seite zeigt daher meine Analyse, meine Vorschläge und was ich gelernt habe, kein Endergebnis. Zahlen sind zusammengefasst und anonymisiert; vertrauliche Teiledaten werden nicht gezeigt.</p>
+   <p><b>Umfang.</b> Ein eigenständiges Lean-Six-Sigma-Projekt, getrennt von meinem Green-Belt-Zertifizierungsprojekt (VantTEC, Projekt 5). Meine Mitarbeit an diesem Projekt endete mit meinem Wechsel nach Deutschland für das Doppelabschlusssemester. Diese Seite zeigt daher meine Analyse, meine Vorschläge und was ich gelernt habe, kein Endergebnis. Zahlen sind zusammengefasst und anonymisiert; vertrauliche Teiledaten werden nicht gezeigt.</p>
   </div>
  </div>
 </section>
@@ -600,8 +601,8 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
 
 <script>
 {
-const usd=n=>Math.round(n).toLocaleString('de-DE')+' $';
-const k=n=>(n/1000).toFixed(1).replace('.',',')+'k $';
+const usd=n=>Math.round(n*0.938).toLocaleString('de-DE')+' €';
+const k=n=>(n*0.938/1000).toFixed(1).replace('.',',')+'k €';
 const months=[['Jan',19540],['Feb',24626],['Mär',19207],['Apr',16366]];
 const plant=[[44365,3034488],[46403,3067204],[45678,3743708],[37435,3405099]];
 const paintTot=months.reduce((a,m)=>a+m[1],0);
@@ -1075,7 +1076,7 @@ document.getElementById('c4-pvals').innerHTML=t+'</svg>';
    <h2>Wie der Erfolg gehalten wird</h2>
    <p>Ausgewählte Punkte aus meinem Kontrollplan.</p>
    <table class="ctrl" id="c5-ctrl"></table>
-   <p class="note">Der Verkauf nicht benötigter Geräte, die beim Sortieren gefunden wurden, bringt etwa 2.000 MXN (≈ 115 USD) pro Jahr, die für Verbrauchsmaterial wie 3D-Druck-Filament genutzt werden.</p>
+   <p class="note">Der Verkauf nicht benötigter Geräte, die beim Sortieren gefunden wurden, bringt etwa 2.000 MXN (ca. 95 EUR) pro Jahr, die für Verbrauchsmaterial wie 3D-Druck-Filament genutzt werden.</p>
   </div>
  </div>
 </section>
@@ -1229,13 +1230,13 @@ document.getElementById('c6-team').innerHTML='<tr><th>Wer</th><th>Rolle</th></tr
   </div>
   <div class="panel">
    <h2>Kontakt</h2>
-   <p>Ich suche ein Praktikum und/oder eine Abschlussarbeit in Deutschland in Fertigung, Qualität oder Produktentwicklung, am liebsten in der Automobilindustrie. Mein Visum erlaubt während des Studiums bis zu 140 Arbeitstage im Jahr.</p>
+   <p>Ich suche ab Februar/März 2027 ein sechsmonatiges Praktikum in Deutschland (Pflichtpraktikum mit Bestätigung der THB oder freiwillig) und eine Bachelorarbeit in der Industrie, die auch während des Praktikums geschrieben werden kann. Bereiche: Fertigung, Qualität oder Produktentwicklung, am liebsten in der Automobilindustrie.</p>
    <div class="contact">
     <p><b>Joshua G. Martínez Zamora</b><br>Brandenburg an der Havel, Deutschland</p>
     <p><a href="mailto:joshua.mtzz.2005@gmail.com">joshua.mtzz.2005@gmail.com</a><br><a href="https://linkedin.com/in/joshua-martinez-zamora-3ba08b355">linkedin.com/in/joshua-martinez-zamora-3ba08b355</a></p>
    </div>
    <p class="mute" style="margin-top:18px;font-size:14px">Studentische Teams: VantTEC (autonome Fahrzeuge, Finanzleiter), Electratón und FSAE (Formula Student), Tec Consulting Club, Maschinenbaukongress IMPULSO.</p>
-   <p class="mute" style="margin-top:8px;font-size:14px">Ehrenamt, 2022 – 2023: Nachhilfe in Spanisch, Mathematik und Englisch für Schüler von 7 bis 18 Jahren und Renovierung von Schulbereichen für Kinder von 7 bis 10 Jahren.</p>
+   <p class="mute" style="margin-top:8px;font-size:14px">Ehrenamt: Nachhilfe in Spanisch, Mathematik und Englisch für Schüler von 7 bis 18 Jahren (01/2022 – 05/2023); Renovierung von Schulbereichen und Einheiten zum psychischen Wohlbefinden für Kinder von 7 bis 10 Jahren (11 – 12/2022).</p>
   </div>
  </div>
 </section>
@@ -1248,10 +1249,10 @@ document.getElementById('c6-team').innerHTML='<tr><th>Wer</th><th>Rolle</th></tr
 {
 const facts=[['6','Industrieprojekte, fünf davon mit Unternehmens­partnern'],['Green Belt','Lean Six Sigma, ILSS, 2026'],['3','Sprachen: Spanisch, Englisch, Deutsch']];
 document.getElementById('facts').innerHTML=facts.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
-const skills=[['CAD / CAE','SolidWorks, ANSYS Mechanical, ANSYS Fluent (CFD), GD&T'],['Qualität und Lean','DMAIC, 8D, SIPOC, FMEA, Ursachenanalyse, 5S, Gemba Walks, TPM, FTQ- / DPMO-Tracking'],['Statistik','Minitab: DOE, ANOVA, Pareto'],['Werkstoffe, Schäden','Fraktographie, Härteprüfung, Licht­mikroskopie (Metallo­graphie), REM'],['Maschinenelemente','Wellen, Passfedern, Schrauben­verbindungen, Lager, Kupplungen, Ermüdung, kritische Drehzahl'],['Projektmanagement','SCRUM, APQP, Gantt, Siemens PLM, Microsoft Planner'],['Finanzen','Budgetplanung, Sponsoren­verhandlungen, Fördermittel­verwaltung'],['IT','Python, MATLAB, Excel, Microsoft Office']];
+const skills=[['CAD / CAE','SolidWorks, ANSYS Fluent (CFD), ANSYS Granta EduPack, GD&T'],['Qualität und Lean','DMAIC, 8D, SIPOC, FMEA, Ursachenanalyse, 5S, Gemba Walks, TPM, FTQ- / DPMO-Tracking'],['Statistik','Minitab: DOE, ANOVA, Pareto'],['Werkstoffe, Schäden','Fraktographie, Härteprüfung, Licht­mikroskopie (Metallo­graphie), REM'],['Maschinenelemente','Wellen, Passfedern, Schrauben­verbindungen, Lager, Kupplungen, Ermüdung, kritische Drehzahl'],['Projektmanagement','Scrum, Gantt, PLM-Methodik (Microsoft Teams), Microsoft Planner'],['Finanzen','Budgetplanung, Sponsoren­verhandlungen, Fördermittel­verwaltung'],['IT','Python, MATLAB, Excel, Microsoft Office']];
 document.getElementById('skills').innerHTML=skills.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
 const cases=[
- ['Die Lackierung verursachte fast die Hälfte des Werksausschusses, und zwei Programme drei Viertel davon','IAC, Tier-1-Zulieferer für Fahrzeuginnenausstattung · Green-Belt-Projekt · DMAIC','Pareto','Ausschussdaten, Prozesslandkarte, Ursachen, Maßnahmenvorschläge'],
+ ['Die Lackierung verursachte fast die Hälfte des Werksausschusses, und zwei Programme drei Viertel davon','IAC, Tier-1-Zulieferer für Fahrzeuginnenausstattung · Lean-Six-Sigma-Projekt · DMAIC','Pareto','Ausschussdaten, Prozesslandkarte, Ursachen, Maßnahmenvorschläge'],
  ['Warum reißt ein Dorn aus 4340-Stahl plötzlich nach etwa 30 Schmiedesequenzen?','FRISA Aerospace · Schadensanalyse und TPM','~30','Sequenzen bis zum Bruch, drei Ursachenfaktoren'],
  ['Die Schwachstellen eines 1,7 m langen HVAC-Gebläseantriebs finden, bevor er im Einsatz versagt','DAIKIN · Auslegung von Maschinenelementen','2,4×','Abstand zur ersten kritischen Drehzahl'],
  ['Farbe und Additiv änderten die Festigkeit der gedruckten Teile nicht, und genau das war die Antwort','ANMARK3D · Versuchsplanung in Minitab','30','PLA-Proben, vollfaktoriell'],
@@ -1259,7 +1260,7 @@ const cases=[
  ['Messdaten aus dem Qualitätslabor rechtzeitig zum Werker bringen','DMG MORI und Rosswag · TH Brandenburg · laufend','17','Wochen, Projektleitung']];
 const urls=['XySt5cjNWRfzZPaeLJd7za','Veh1ccdA9VTuQ9Y86cubHe','SXPcWrcyiLMwkdrpp8B44M','XbQ1c4mHQETVyZ3BFDstyV','DsaPDX9GYJxXqayNwqUqgX','KShETyPxgtJZJBQqRx9D23'];
 document.getElementById('idx').innerHTML=cases.map((c,i)=>`<li><span class="n">${i+1}</span><a href="#c${i+1}"><span class="t">${c[0]}<span class="w">${c[1]}</span></span></a><span class="f"><span class="num">${c[2]}</span><small>${c[3]}</small></span></li>`).join('');
-const certs=[['05/2026','<b>Lean Six Sigma Green Belt</b> (50 h), International Lean Six Sigma'],['11/2025','Lean Six Sigma Yellow Belt (20 h), International Lean Six Sigma'],['04/2025','Lean Six Sigma White Belt (4 h) und Lean Leader, International Lean Six Sigma'],['2026','Common Purpose, U21 Global Citizens: interkulturelle Kompetenz und Führung'],['06/2025','Map the System, University of Oxford, Saïd Business School: Systemdenken'],['05/2025','Conscious Leadership, Tecnológico de Monterrey'],['10–12/2024','Welding Inspection Specialist, AWS B5.2 (40 h)'],['06/2024','Diplom in Solarenergie, Isolenum Innovación Sustentable']];
+const certs=[['05/2026','<b>Lean Six Sigma Green Belt</b> (50 h), International Lean Six Sigma'],['11/2025','Lean Six Sigma Yellow Belt (20 h), International Lean Six Sigma'],['04/2025','Lean Six Sigma White Belt (4 h) und Lean Leader, International Lean Six Sigma'],['2026','Common Purpose, U21 Global Citizens: interkulturelle Kompetenz und Führung'],['06/2025','Map the System, University of Oxford, Saïd Business School: Systemdenken'],['05/2025','Conscious Leadership, Tecnológico de Monterrey'],['10–12/2024','Zertifizierter Welding Inspection Specialist (WIS/WIA), AWS B5.2 (40 h), AWS Student Chapter, Tec de Monterrey'],['06/2024','Zertifikatskurs Solarenergie (Solarthermie und Photovoltaik), Isolenum Innovación Sustentable']];
 document.getElementById('certs').innerHTML=certs.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
 }
 </script>
