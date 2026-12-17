@@ -445,9 +445,10 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
 </style>
 <meta name="description" content="Engineering portfolio of Joshua G. Martínez Zamora, mechanical engineering student (Tecnológico de Monterrey and TH Brandenburg).">
 <style>.topnav{position:sticky;top:0;z-index:10;display:flex;justify-content:flex-end;gap:16px;align-items:center;padding:8px max(5vw,16px);background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid #dfe3e6;font:600 14px/1.4 Inter,system-ui,sans-serif}.topnav a{color:#0b5d63;text-decoration:none}.topnav a.on{color:#14161a;text-decoration:underline}.topnav .sp{flex:1;color:#5a636b;font-weight:500}.case{scroll-margin-top:44px}@media print{.topnav{display:none}}</style>
+<style id="scope-nobreak">@media print{.scope{break-inside:avoid}h2,h3{break-after:avoid}}</style>
 </head>
 <body>
-<nav class="topnav"><span class="sp">Joshua G. Martínez Zamora</span><a class="on" href="./" hreflang="en">EN</a><a href="de/" hreflang="de">DE</a><a href="Joshua_Martinez_Portfolio_EN.pdf" download>Download PDF</a></nav>
+<nav class="topnav"><span class="sp">Joshua G. Martínez Zamora</span><a class="on" href="./" hreflang="en">EN</a><a href="de/" hreflang="de">DE</a><a href="pdf/Joshua_Martinez_Portfolio_EN.pdf" download>Download PDF</a></nav>
 <div class="fr">
 
 <section class="sheet cover">
@@ -473,7 +474,7 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
     <dl class="spec">
      <dt>09/2026 – 08/2027</dt><dd><b>TH Brandenburg</b>, Mechanical Engineering, DHIK dual-degree programme</dd>
      <dt>2023 – 2027</dt><dd><b>Tecnológico de Monterrey</b>, B.Sc. Mechanical Engineering</dd>
-     <dt>08/2020 – 05/2023</dt><dd><b>International Baccalaureate Diploma</b>, Tecnológico de Monterrey high school: Business and Management (HL), Mathematics and Physics (SL), Extended Essay in physics on nuclear fission and fusion</dd>
+     <dt>08/2020 – 05/2023</dt><dd><b>International Baccalaureate Diploma</b>, Tecnológico de Monterrey high school: Business and Management (HL), Mathematics and Physics (SL)</dd>
      <dt>06/2022 – 07/2022</dt><dd><b>Introduction to Engineering Programme</b> in Germany, with plant visits at Porsche, BMW, Mercedes-Benz and Volkswagen</dd>
     </dl>
     <h3 style="margin-top:22px">Languages</h3>
@@ -520,13 +521,13 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
  <div class="wrap cols">
   <div class="panel">
    <h2>Four defect families explain 61% of paint-related scrap</h2>
-   <p>Cost of paint-related defect codes, April 2026, USD.</p>
+   <p>Cost of paint-related defect codes, April 2026, EUR.</p>
    <div class="bars" id="c1-pareto"></div>
-   <p class="note">Contamination combines two contamination codes. Data from the plant's monthly scrap report.</p>
+   <p class="note">Contamination combines two contamination codes. Data from the plant's monthly scrap report, converted from USD at about 0.94 EUR per USD.</p>
   </div>
   <div class="panel">
    <h2>Two programs carry 75% of the paint scrap</h2>
-   <p>Paint scrap by vehicle program, January to April 2026, USD.</p>
+   <p>Paint scrap by vehicle program, January to April 2026, EUR.</p>
    <div class="bars" id="c1-programs"></div>
    <p class="note">Programs anonymised. A door-panel program and an instrument-panel program lead.</p>
   </div>
@@ -536,8 +537,8 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
 <section class="band" style="padding-top:0">
  <div class="wrap cols">
   <div class="panel">
-   <h2>A steady baseline of about 20k USD a month</h2>
-   <p>Monthly paint scrap, 2026, USD.</p>
+   <h2>A steady baseline of about EUR 18.7k a month</h2>
+   <p>Monthly paint scrap, 2026, EUR.</p>
    <div class="months" id="c1-months"></div>
    <div class="mlab" id="c1-mlab"></div>
   </div>
@@ -545,11 +546,11 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
    <h2>What I did</h2>
    <div class="steps" style="grid-template-columns:minmax(0,1fr)">
     <div><b>Define.</b> Mapped the full painting process as a SIPOC with swim lanes: suppliers, inputs, the eleven process steps, outputs and customers from Tier 1 to the OEM.</div>
-    <div><b>Measure.</b> Worked with the plant's scrap reporting (tens of thousands of scrap records per year) to quantify paint scrap per month, per program and per defect code.</div>
-    <div><b>Analyse.</b> Built Pareto views to separate the vital few causes from the many small ones and linked each defect family back to the process step where it starts. The cleaning area stood out as the main source of defects and waste.</div>
+    <div><b>Measure.</b> Worked with the plant's scrap reporting (tens of thousands of scrap records per year) to quantify paint scrap per month, per program and per defect code, with First Time Quality (FTQ) as the process quality metric. Joined Gemba walks and quality checks on the line.</div>
+    <div><b>Analyse.</b> Built Pareto views to separate the vital few causes from the many small ones and linked each defect family back to the process step where it starts. Assessed the failure modes with an FMEA. The cleaning area stood out as the main source of defects and waste.</div>
     <div><b>Improve (proposed).</b> Recommended a set of countermeasures for the cleaning area, starting with standardised cleaning (below).</div>
    </div>
-   <ul class="tools"><li>DMAIC</li><li>SIPOC</li><li>Swim-lane mapping</li><li>Pareto analysis</li><li>Excel pivot tables</li><li>Lean Six Sigma Green Belt</li></ul>
+   <ul class="tools"><li>DMAIC</li><li>SIPOC</li><li>Swim-lane mapping</li><li>Pareto analysis</li><li>FMEA</li><li>FTQ</li><li>Gemba walks</li><li>Excel pivot tables</li><li>Lean Six Sigma Green Belt</li></ul>
   </div>
  </div>
 </section>
@@ -578,7 +579,7 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
    <div><b>The map comes before the data.</b> Without the process map, defect codes are only labels; with it, each one points to a step and an owner.</div>
   </div>
   <div class="scope">
-   <p><b>Scope.</b> My part in this project ended when I moved to Germany for my dual-degree semester, so this page shows my analysis, my proposals and what I learned, not a final result. Figures are aggregated and anonymised; no confidential part data is shown.</p>
+   <p><b>Scope.</b> An independent Lean Six Sigma project, separate from my Green Belt certification project (VantTEC, case 5). My part in this project ended when I moved to Germany for my dual-degree semester, so this page shows my analysis, my proposals and what I learned, not a final result. Figures are aggregated and anonymised; no confidential part data is shown.</p>
   </div>
  </div>
 </section>
@@ -599,8 +600,8 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
 
 <script>
 {
-const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
-const k=n=>'$'+(n/1000).toFixed(1)+'k';
+const usd=n=>'€'+Math.round(n*0.938).toLocaleString('en-US');
+const k=n=>'€'+(n*0.938/1000).toFixed(1)+'k';
 const months=[['Jan',19540],['Feb',24626],['Mar',19207],['Apr',16366]];
 const plant=[[44365,3034488],[46403,3067204],[45678,3743708],[37435,3405099]];
 const paintTot=months.reduce((a,m)=>a+m[1],0);
@@ -1075,7 +1076,7 @@ document.getElementById('c4-pvals').innerHTML=t+'</svg>';
    <h2>How the gain is held</h2>
    <p>Selected points from my control plan.</p>
    <table class="ctrl" id="c5-ctrl"></table>
-   <p class="note">Selling unneeded equipment found in the sort step brings about 2,000 MXN (≈ 115 USD) a year, used to buy consumables such as 3D-printing filament.</p>
+   <p class="note">Selling unneeded equipment found in the sort step brings about 2,000 MXN (approx. EUR 95) a year, used to buy consumables such as 3D-printing filament.</p>
   </div>
  </div>
 </section>
@@ -1229,13 +1230,13 @@ document.getElementById('c6-team').innerHTML='<tr><th>Who</th><th>Role</th></tr>
   </div>
   <div class="panel">
    <h2>Let's talk</h2>
-   <p>I am looking for an internship and/or thesis in Germany in manufacturing, quality or product development, ideally in the automotive industry. My visa allows work of up to 140 days a year during my studies.</p>
+   <p>I am looking for a 6-month internship in Germany from February/March 2027 (mandatory, with THB confirmation, or voluntary) and a bachelor thesis in industry, which can be written during the internship. Fields: manufacturing, quality or product development, ideally in the automotive industry.</p>
    <div class="contact">
     <p><b>Joshua G. Martínez Zamora</b><br>Brandenburg an der Havel, Germany</p>
     <p><a href="mailto:joshua.mtzz.2005@gmail.com">joshua.mtzz.2005@gmail.com</a><br><a href="https://linkedin.com/in/joshua-martinez-zamora-3ba08b355">linkedin.com/in/joshua-martinez-zamora-3ba08b355</a></p>
    </div>
    <p class="mute" style="margin-top:18px;font-size:14px">Student teams: VantTEC (autonomous vehicles, financial director), Electratón and FSAE (Formula Student), Tec Consulting Club, IMPULSO mechanical engineering congress.</p>
-   <p class="mute" style="margin-top:8px;font-size:14px">Community service, 2022 – 2023: volunteer tutor in Spanish, maths and English for students aged 7 to 18, and refurbishing school areas for children aged 7 to 10.</p>
+   <p class="mute" style="margin-top:8px;font-size:14px">Volunteering: tutor in Spanish, maths and English for students aged 7 to 18 (01/2022 – 05/2023); renovating school areas and sessions on psychological well-being for children aged 7 to 10 (11 – 12/2022).</p>
   </div>
  </div>
 </section>
@@ -1248,10 +1249,10 @@ document.getElementById('c6-team').innerHTML='<tr><th>Who</th><th>Role</th></tr>
 {
 const facts=[['6','industry cases, five with company partners'],['Green Belt','Lean Six Sigma, ILSS, 2026'],['3','languages: Spanish, English, German']];
 document.getElementById('facts').innerHTML=facts.map(f=>`<div><span class="num">${f[0]}</span><small>${f[1]}</small></div>`).join('');
-const skills=[['CAD / CAE','SolidWorks, ANSYS Mechanical, ANSYS Fluent (CFD), GD&T'],['Quality and Lean','DMAIC, 8D, SIPOC, FMEA, root cause analysis, 5S, Gemba walks, TPM, FTQ / DPMO tracking'],['Statistics','Minitab: DOE, ANOVA, Pareto'],['Materials and failure','Fractography, hardness testing, optical metallography, SEM'],['Machine design','Shafts, keys, bolted joints, bearings, couplings, fatigue, critical speed'],['Project management','SCRUM, APQP, Gantt, Siemens PLM, Microsoft Planner'],['Finance','Budget planning, sponsor negotiation, grant management'],['IT','Python, MATLAB, Excel, Microsoft Office']];
+const skills=[['CAD / CAE','SolidWorks, ANSYS Fluent (CFD), ANSYS Granta EduPack, GD&T'],['Quality and Lean','DMAIC, 8D, SIPOC, FMEA, root cause analysis, 5S, Gemba walks, TPM, FTQ / DPMO tracking'],['Statistics','Minitab: DOE, ANOVA, Pareto'],['Materials and failure','Fractography, hardness testing, optical metallography, SEM'],['Machine design','Shafts, keys, bolted joints, bearings, couplings, fatigue, critical speed'],['Project management','Scrum, Gantt, PLM methodology (Microsoft Teams), Microsoft Planner'],['Finance','Budget planning, sponsor negotiation, grant management'],['IT','Python, MATLAB, Excel, Microsoft Office']];
 document.getElementById('skills').innerHTML=skills.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
 const cases=[
- ['Paint drove almost half of the plant\'s scrap, and two programs drove three quarters of that','IAC, Tier-1 automotive interiors · Green Belt project · DMAIC','Pareto','scrap data, process map, root causes, proposals'],
+ ['Paint drove almost half of the plant\'s scrap, and two programs drove three quarters of that','IAC, Tier-1 automotive interiors · Lean Six Sigma project · DMAIC','Pareto','scrap data, process map, root causes, proposals'],
  ['Why does a 4340 steel mandrel crack suddenly after about 30 forging sequences?','FRISA Aerospace · failure analysis and TPM','~30','sequences to failure, three root-cause factors'],
  ['Finding the weak links in a 1.7 m HVAC blower drive before it fails in the field','DAIKIN · machine element design','2.4×','margin to the first critical speed'],
  ['Colour and additive did not change the strength of the printed parts, and that was the answer','ANMARK3D · design of experiments in Minitab','30','PLA specimens, full factorial'],
@@ -1259,7 +1260,7 @@ const cases=[
  ['Getting measurement data from the quality lab to the operator in time to act','DMG MORI and Rosswag · TH Brandenburg · in progress','17','weeks, project lead']];
 const urls=['XySt5cjNWRfzZPaeLJd7za','Veh1ccdA9VTuQ9Y86cubHe','SXPcWrcyiLMwkdrpp8B44M','XbQ1c4mHQETVyZ3BFDstyV','DsaPDX9GYJxXqayNwqUqgX','KShETyPxgtJZJBQqRx9D23'];
 document.getElementById('idx').innerHTML=cases.map((c,i)=>`<li><span class="n">${i+1}</span><a href="#c${i+1}"><span class="t">${c[0]}<span class="w">${c[1]}</span></span></a><span class="f"><span class="num">${c[2]}</span><small>${c[3]}</small></span></li>`).join('');
-const certs=[['05/2026','<b>Lean Six Sigma Green Belt</b> (50 h), International Lean Six Sigma'],['11/2025','Lean Six Sigma Yellow Belt (20 h), International Lean Six Sigma'],['04/2025','Lean Six Sigma White Belt (4 h) and Lean Leader, International Lean Six Sigma'],['2026','Common Purpose, U21 Global Citizens: intercultural competence and leadership'],['06/2025','Map the System, University of Oxford, Saïd Business School: systems thinking'],['05/2025','Conscious Leadership, Tecnológico de Monterrey'],['10–12/2024','Welding Inspection Specialist, AWS B5.2 (40 h)'],['06/2024','Diploma in Solar Energy, Isolenum Innovación Sustentable']];
+const certs=[['05/2026','<b>Lean Six Sigma Green Belt</b> (50 h), International Lean Six Sigma'],['11/2025','Lean Six Sigma Yellow Belt (20 h), International Lean Six Sigma'],['04/2025','Lean Six Sigma White Belt (4 h) and Lean Leader, International Lean Six Sigma'],['2026','Common Purpose, U21 Global Citizens: intercultural competence and leadership'],['06/2025','Map the System, University of Oxford, Saïd Business School: systems thinking'],['05/2025','Conscious Leadership, Tecnológico de Monterrey'],['10–12/2024','Certified Welding Inspection Specialist (WIS/WIA), AWS B5.2 (40 h), AWS Student Chapter, Tec de Monterrey'],['06/2024','Certificate course in solar energy (solar thermal and photovoltaics), Isolenum Innovación Sustentable']];
 document.getElementById('certs').innerHTML=certs.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('');
 }
 </script>
